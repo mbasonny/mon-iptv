@@ -1,0 +1,7 @@
+-keepattributes *Annotation*, InnerClasses
+-keep,includedescriptorclasses class io.github.mbasonny.moniptv.**$$serializer { *; }
+-keepclassmembers class io.github.mbasonny.moniptv.** { *** Companion; }
+-keepclasseswithmembers class io.github.mbasonny.moniptv.** { kotlinx.serialization.KSerializer serializer(...); }
+-dontwarn org.conscrypt.**
+-dontwarn org.bouncycastle.**
+-dontwarn org.openjsse.**
