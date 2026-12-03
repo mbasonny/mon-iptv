@@ -1,0 +1,28 @@
+# Abonnements officiels : affichés sur la page et dans le README.
+# On ne revend rien et on ne rediffuse rien : la personne s'abonne chez le diffuseur,
+# et les chaînes se chargent dans son application officielle.
+- name: CANAL+ Afrique (myCANAL)
+  includes: "A+, Novelas TV, Nollywood TV, CANAL+ Sport, Canal+ Première…, plus les chaînes camerounaises du bouquet"
+  where: "Afrique francophone, dont le Cameroun"
+  how: "Abonnement chez CANAL+ Afrique, puis l'application myCANAL sur la télé, le téléphone ou l'ordinateur."
+  url: https://www.canalplus-afrique.com/
+- name: beIN SPORTS CONNECT
+  includes: "beIN SPORTS (football, Ligue des champions selon les pays…)"
+  where: "Afrique du Nord, Moyen-Orient, France et autres"
+  how: "Abonnement sur le site, puis l'application beIN CONNECT."
+  url: https://connect.beinsports.com/
+- name: DStv Stream
+  includes: "SuperSport, Africa Magic, chaînes anglophones africaines"
+  where: "Afrique anglophone"
+  how: "Abonnement DStv, puis l'application DStv."
+  url: https://www.dstv.com/
+- name: StarTimes ON
+  includes: "Chaînes africaines, novelas doublées, sport"
+  where: "Afrique subsaharienne"
+  how: "Abonnement StarTimes, puis l'application StarTimes ON."
+  url: https://www.startimestv.com/
+- name: Pluto TV (gratuit, avec publicité)
+  includes: "Novelas, films, séries : déjà en partie dans la playlist novelas.m3u"
+  where: "Monde entier selon les pays"
+  how: "Gratuit, sans abonnement : application Pluto TV ou site web."
+  url: https://pluto.tv/

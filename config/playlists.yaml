@@ -1,0 +1,132 @@
+# Définition des playlists générées.
+# Chaque entrée produit un fichier .m3u : un lien à coller dans une application IPTV.
+# Filtres (tous optionnels, combinés avec ET ; les valeurs d'une liste avec OU) :
+#   regions     codes de régions affichées (voir regions.yaml) : afrique, europe, ameriques, moyen-orient, asie, oceanie
+#   countries   codes pays ISO (CM, FR, US…)
+#   languages   codes ISO 639-3 (fra, eng, spa, por…)
+#   categories  catégories iptv-org (news, sports, movies…)
+#   name_regex  expression régulière sur le nom de la chaîne
+#   min_quality hauteur minimale en pixels (ex. 720)
+# group_by : region | country | category | language  (dossiers affichés dans l'app)
+# keep_geo : garder aussi les flux refusés depuis le serveur de vérification (403),
+#            utile pour les chaînes qui ne marchent que depuis leur pays.
+
+base_url: https://mbasonny.github.io/mon-iptv
+
+playlists:
+  - file: tout.m3u
+    title: Toutes les chaînes
+    description: Toutes les chaînes vérifiées, classées par région.
+    group_by: region
+
+  # ---------- Régions ----------
+  - file: afrique.m3u
+    title: Afrique
+    description: Toute l'Afrique, un dossier par pays.
+    regions: [afrique]
+    group_by: country
+    keep_geo: true
+  - file: cameroun.m3u
+    title: Cameroun
+    description: Toutes les chaînes camerounaises disponibles librement (CRTV, CRTV News…).
+    countries: [CM]
+    group_by: category
+    keep_geo: true
+  - file: afrique-francophone.m3u
+    title: Afrique francophone
+    description: Chaînes africaines en français.
+    regions: [afrique]
+    languages: [fra]
+    group_by: country
+    keep_geo: true
+  - file: europe.m3u
+    title: Europe
+    regions: [europe]
+    group_by: country
+  - file: ameriques.m3u
+    title: Amériques
+    description: Canada, États-Unis, Caraïbes, Amérique latine.
+    regions: [ameriques]
+    group_by: country
+  - file: moyen-orient-asie.m3u
+    title: Moyen-Orient, Asie, Océanie
+    regions: [moyen-orient, asie, oceanie]
+    group_by: country
+
+  # ---------- Langues ----------
+  - file: francophone.m3u
+    title: En français
+    languages: [fra]
+    group_by: region
+  - file: anglophone.m3u
+    title: En anglais
+    languages: [eng]
+    group_by: region
+
+  # ---------- Thèmes ----------
+  - file: novelas.m3u
+    title: Novelas
+    description: Chaînes de novelas et telenovelas gratuites (Pluto TV, Tlnovelas, Frequence Novelas…).
+    name_regex: "novela|telenovela|tlnovelas"
+    group_by: language
+  - file: sport.m3u
+    title: Sport
+    categories: [sports, outdoor, auto]
+    group_by: region
+  - file: info.m3u
+    title: Info
+    categories: [news, business, weather]
+    group_by: region
+  - file: films-series.m3u
+    title: Films et séries
+    categories: [movies, series, classic]
+    group_by: region
+  - file: jeunesse.m3u
+    title: Jeunesse
+    categories: [kids, animation, family]
+    group_by: region
+  - file: musique.m3u
+    title: Musique
+    categories: [music]
+    group_by: region
+  - file: documentaires.m3u
+    title: Documentaires et découverte
+    categories: [documentary, science, travel, culture, education, cooking]
+    group_by: region
+  - file: divertissement.m3u
+    title: Divertissement
+    categories: [entertainment, comedy, lifestyle]
+    group_by: region
+  - file: religion.m3u
+    title: Religion
+    categories: [religious]
+    group_by: region
+  - file: hd.m3u
+    title: HD seulement (720p et plus)
+    description: Pour une bonne connexion. Évite les flux en basse définition.
+    min_quality: 720
+    group_by: region
+
+  # ---------- Anciens liens (gardés pour ne rien casser) ----------
+  - file: playlist_afrique.m3u
+    legacy: true
+    title: Ancien lien « playlist_afrique » (français et anglais, par région)
+    languages: [fra, eng]
+    group_by: region
+  - file: playlist_bouquet.m3u
+    legacy: true
+    title: Ancien lien « playlist_bouquet » (français et anglais, par thème)
+    languages: [fra, eng]
+    group_by: category
+
+# Guides des programmes (EPG) proposés aux applications. Peu de fichiers = chargement rapide.
+epg:
+  afrique.m3u: [NG1, ZA1, KE1, FR1]
+  cameroun.m3u: [FR1]
+  afrique-francophone.m3u: [FR1]
+  europe.m3u: [FR1, UK1, DE1, ES1, IT1, PT1]
+  ameriques.m3u: [US1, CA1, MX1, BR1]
+  francophone.m3u: [FR1, CA1]
+  anglophone.m3u: [UK1, US1]
+  novelas.m3u: [US1, MX1]
+epg_url: "https://epgshare01.online/epgshare01/epg_ripper_{code}.xml.gz"

@@ -1,0 +1,4 @@
+aiohttp>=3.9
+pyyaml>=6
+segno>=1.6
+pytest>=8

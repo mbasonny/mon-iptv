@@ -1,0 +1,23 @@
+# Ce qui n'entre JAMAIS dans les playlists.
+# 1. Le contenu pour adultes et les chaînes de la liste noire juridique d'iptv-org (automatique).
+# 2. Les chaînes de bouquets payants : elles ne sont pas diffusées gratuitement.
+#    Pour les regarder, il faut l'abonnement officiel (voir la section « Abonnements officiels » du README).
+premium_name_regex:
+  - "\\bcanal\\s*\\+"
+  - "\\bcanal\\s+plus\\b"
+  - "\\bbein\\b"
+  - "\\bdazn\\b"
+  - "\\bsky\\s+(sports?|cinema)\\b"
+  - "\\bnovelas\\s+tv\\b"        # chaîne du groupe Canal+
+  - "\\bsupersport\\b"
+  - "\\bdstv\\b"
+  - "\\bshowmax\\b"
+premium_networks:
+  - Canal+
+  - Groupe Canal+
+  - beIN Media Group
+  - MultiChoice
+  - DAZN
+
+# Domaines à écarter (instables ou connus pour rediffuser sans droits). Ajouter au besoin.
+blocked_domains: []

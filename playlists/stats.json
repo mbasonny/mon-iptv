@@ -1,0 +1,54 @@
+{
+ "updated": "2026-12-03 04:12 UTC",
+ "checked": true,
+ "candidates": 19677,
+ "channels": 11688,
+ "status": {
+  "ok": 14067,
+  "dead": 2442,
+  "timeout": 1257,
+  "geo": 1911
+ },
+ "excluded": {
+  "bouquet payant": 63,
+  "adulte ou fermée": 109,
+  "lien invalide": 19,
+  "liste noire iptv-org": 16
+ },
+ "sources": {
+  "iptv-org": 18798,
+  "Free-TV": 2064
+ },
+ "regions": {
+  "International": 1510,
+  "Amériques": 3739,
+  "Europe": 4125,
+  "Afrique": 223,
+  "Asie": 1607,
+  "Moyen-Orient": 425,
+  "Océanie": 59
+ },
+ "playlists": {
+  "tout.m3u": 10578,
+  "afrique.m3u": 223,
+  "cameroun.m3u": 13,
+  "afrique-francophone.m3u": 75,
+  "europe.m3u": 3522,
+  "ameriques.m3u": 3536,
+  "moyen-orient-asie.m3u": 1953,
+  "francophone.m3u": 363,
+  "anglophone.m3u": 2427,
+  "novelas.m3u": 21,
+  "sport.m3u": 425,
+  "info.m3u": 998,
+  "films-series.m3u": 978,
+  "jeunesse.m3u": 458,
+  "musique.m3u": 652,
+  "documentaires.m3u": 596,
+  "divertissement.m3u": 1015,
+  "religion.m3u": 679,
+  "hd.m3u": 7057,
+  "playlist_afrique.m3u": 2749,
+  "playlist_bouquet.m3u": 2749
+ }
+}

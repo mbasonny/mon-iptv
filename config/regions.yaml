@@ -1,0 +1,61 @@
+# Régions affichées → régions iptv-org (https://iptv-org.github.io/api/regions.json).
+# Un pays appartient à la PREMIÈRE région de cette liste qui le contient
+# (ex. l'Égypte est à la fois en Afrique et au Moyen-Orient : elle va en Afrique).
+order: [afrique, europe, ameriques, moyen-orient, asie, oceanie]
+regions:
+  afrique: { label: Afrique, iptv_org: [AFR] }
+  europe: { label: Europe, iptv_org: [EUR] }
+  ameriques: { label: Amériques, iptv_org: [AMER] }
+  moyen-orient: { label: Moyen-Orient, iptv_org: [MIDEAST] }
+  asie: { label: Asie, iptv_org: [ASIA] }
+  oceanie: { label: Océanie, iptv_org: [OCE] }
+fallback: International
+
+# Libellés français des catégories iptv-org
+categories:
+  general: Généralistes
+  news: Info
+  business: Info
+  weather: Info
+  sports: Sport
+  outdoor: Sport
+  auto: Sport
+  movies: Films et séries
+  series: Films et séries
+  classic: Films et séries
+  kids: Jeunesse
+  animation: Jeunesse
+  family: Jeunesse
+  music: Musique
+  documentary: Documentaires
+  science: Documentaires
+  travel: Documentaires
+  culture: Culture
+  education: Éducation
+  cooking: Cuisine
+  entertainment: Divertissement
+  comedy: Divertissement
+  lifestyle: Divertissement
+  religious: Religion
+  legislative: Parlement et institutions
+  public: Généralistes
+  shop: Téléachat
+  relax: Détente
+  interactive: Divertissement
+  undefined: Autres
+
+languages:
+  fra: Français
+  eng: Anglais
+  spa: Espagnol
+  por: Portugais
+  ara: Arabe
+  deu: Allemand
+  ita: Italien
+  hau: Haoussa
+  swa: Swahili
+  yor: Yoruba
+  ibo: Igbo
+  zul: Zoulou
+  amh: Amharique
+  lin: Lingala
