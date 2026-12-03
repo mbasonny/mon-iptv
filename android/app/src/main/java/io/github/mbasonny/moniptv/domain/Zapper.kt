@@ -20,5 +20,5 @@ class Zapper(private val size: Int, start: Int) {
         return index
     }
 
-    companion object { const val MAX_RETRIES = 2 }
+    companion object { const val MAX_RETRIES = 1 }
 }

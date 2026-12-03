@@ -30,6 +30,7 @@ import androidx.media3.datasource.okhttp.OkHttpDataSource
 import androidx.media3.exoplayer.DefaultLoadControl
 import androidx.media3.exoplayer.ExoPlayer
 import androidx.media3.exoplayer.source.DefaultMediaSourceFactory
+import androidx.media3.exoplayer.upstream.DefaultLoadErrorHandlingPolicy
 import androidx.media3.ui.AspectRatioFrameLayout
 import androidx.media3.ui.PlayerView
 import io.github.mbasonny.moniptv.PlayQueue
@@ -51,6 +52,9 @@ class PlayerActivity : ComponentActivity() {
     private val handler = Handler(Looper.getMainLooper())
     private val hideInfo = Runnable { info.animate().alpha(0f).setDuration(300).start() }
     private val retry = Runnable { player?.prepare() }
+    private val playerHttp by lazy {
+        Services.get(this).http.newBuilder().connectTimeout(5, java.util.concurrent.TimeUnit.SECONDS).build()
+    }
 
     @SuppressLint("ClickableViewAccessibility")
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -144,14 +148,18 @@ class PlayerActivity : ComponentActivity() {
         val p = player ?: return
         handler.removeCallbacks(retry)
         val c = channels[index]
-        val ds = OkHttpDataSource.Factory(Services.get(this).http).apply {
+        val ds = OkHttpDataSource.Factory(playerHttp).apply {
             setUserAgent(c.userAgent ?: DEFAULT_UA)
             c.referrer?.let { setDefaultRequestProperties(mapOf("Referer" to it)) }
         }
         val item = MediaItem.Builder().setUri(c.url).apply {
             if (c.url.contains(".m3u8", ignoreCase = true)) setMimeType(MimeTypes.APPLICATION_M3U8)
         }.build()
-        p.setMediaSource(DefaultMediaSourceFactory(ds).createMediaSource(item))
+        p.setMediaSource(
+            DefaultMediaSourceFactory(ds)
+                .setLoadErrorHandlingPolicy(DefaultLoadErrorHandlingPolicy(1)) // échec rapide : message clair en ~15 s au lieu de 2 min
+                .createMediaSource(item),
+        )
         p.playWhenReady = true
         p.prepare()
         showInfo()

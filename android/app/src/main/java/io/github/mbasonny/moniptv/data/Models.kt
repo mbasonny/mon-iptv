@@ -15,6 +15,9 @@ data class Channel(
     val referrer: String? = null,
 ) {
     val id: String get() = url
+
+    /** Identité stable de la chaîne (le lien du flux peut changer d'un jour à l'autre). */
+    val key: String get() = tvgId ?: name.substringBefore(" (").trim().lowercase()
 }
 
 @Serializable

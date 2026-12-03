@@ -65,4 +65,13 @@ class PlaylistRepositoryTest {
         assertEquals("X TV", s.appName); assertNull(s.appPackage)
         assertEquals("/app/abonnements.json", server.takeRequest().path)
     }
+
+    @Test fun corrupt_cache_returns_null_instead_of_crashing() {
+        File(dir, "app_index.json").writeText("{\"updated\":\"x\",\"playl")
+        File(dir, "app_abonnements.json").writeText("")
+        val r = repo()
+        assertNull(r.cachedIndex())
+        assertNull(r.cachedSubscriptions())
+        assertTrue(!File(dir, "app_index.json").exists())
+    }
 }

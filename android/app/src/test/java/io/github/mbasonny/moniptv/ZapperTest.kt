@@ -20,9 +20,8 @@ class ZapperTest {
         assertEquals(1, z.previous())
     }
 
-    @Test fun retry_budget_is_two() {
+    @Test fun retry_budget_is_one() {
         val z = Zapper(5, 0)
-        assertTrue(z.onError())
         assertTrue(z.onError())
         assertFalse(z.onError())
         assertFalse(z.onError())
@@ -30,14 +29,14 @@ class ZapperTest {
 
     @Test fun budget_resets_on_zap() {
         val z = Zapper(5, 0)
-        repeat(3) { z.onError() }
+        repeat(2) { z.onError() }
         z.next()
         assertTrue(z.onError())
     }
 
     @Test fun budget_resets_when_playing() {
         val z = Zapper(5, 0)
-        repeat(3) { z.onError() }
+        repeat(2) { z.onError() }
         z.onPlaying()
         assertTrue(z.onError())
     }

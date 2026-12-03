@@ -57,6 +57,8 @@ import io.github.mbasonny.moniptv.Services
 import io.github.mbasonny.moniptv.data.Channel
 import io.github.mbasonny.moniptv.data.PlaylistInfo
 import io.github.mbasonny.moniptv.domain.ChannelFilter
+import io.github.mbasonny.moniptv.domain.ChannelResolver
+import androidx.compose.runtime.produceState
 import io.github.mbasonny.moniptv.player.PlayerActivity
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
@@ -85,14 +87,22 @@ fun ChannelsScreen(playlist: PlaylistInfo?, special: Special?) {
         loaded = withContext(Dispatchers.Default) { services.repo.cachedChannels(playlist.file) }
         services.repo.refreshChannels(playlist.file).onSuccess { loaded = it }.onFailure { error = loaded == null }
     }
+    // Favoris et récents : on reprend le lien du jour dans la liste complète (le lien d'un flux change parfois).
+    var today by remember { mutableStateOf<List<Channel>>(emptyList()) }
+    if (special != null) LaunchedEffect(Unit) {
+        today = withContext(Dispatchers.Default) { services.repo.cachedChannels("tout.m3u") } ?: emptyList()
+    }
     val all = when (special) {
-        Special.FAVORITES -> favorites
-        Special.RECENTS -> recents
+        Special.FAVORITES -> remember(favorites, today) { ChannelResolver.refresh(favorites, today) }
+        Special.RECENTS -> remember(recents, today) { ChannelResolver.refresh(recents, today) }
         null -> loaded ?: emptyList()
     }
-    val groups = remember(all) { ChannelFilter.groups(all) }
-    val shown = remember(all, query, group) { ChannelFilter.apply(all, query, group) }
-    val favIds = remember(favorites) { favorites.map { it.id }.toSet() }
+    val index by produceState<ChannelFilter.Index?>(null, all) { value = withContext(Dispatchers.Default) { ChannelFilter.Index(all) } }
+    val groups by produceState(emptyList<String>(), all) { value = withContext(Dispatchers.Default) { ChannelFilter.groups(all) } }
+    val shown by produceState(emptyList<Channel>(), index, query, group) {
+        value = index?.let { idx -> withContext(Dispatchers.Default) { idx.search(query, group) } } ?: emptyList()
+    }
+    val favKeys = remember(favorites) { favorites.map { it.key }.toSet() }
     val title = playlist?.title ?: special?.title ?: ""
     var focusedOnce by remember { mutableStateOf(false) }
     LaunchedEffect(shown.isNotEmpty()) {
@@ -149,7 +159,7 @@ fun ChannelsScreen(playlist: PlaylistInfo?, special: Special?) {
             itemsIndexed(shown, key = { _, c -> c.id }) { i, c ->
                 val toggle = { scope.launch { services.prefs.toggleFavorite(c) }; Unit }
                 ChannelCard(
-                    c, c.id in favIds, if (i == 0) Modifier.focusRequester(firstCard) else Modifier,
+                    c, c.key in favKeys, if (i == 0) Modifier.focusRequester(firstCard) else Modifier,
                     onClick = { PlayQueue.channels = shown; PlayerActivity.start(context, i) },
                     onLongClick = toggle,
                 )

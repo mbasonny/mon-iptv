@@ -20,11 +20,11 @@ class UserPrefs(private val store: DataStore<Preferences>) {
     val recents: Flow<List<Channel>> = store.data.map { decode(it[recKey]) }
 
     suspend fun toggleFavorite(c: Channel) = update(favKey) { list ->
-        if (list.any { it.id == c.id }) list.filterNot { it.id == c.id } else list + c
+        if (list.any { it.key == c.key }) list.filterNot { it.key == c.key } else list + c
     }
 
     suspend fun addRecent(c: Channel) = update(recKey) { list ->
-        (listOf(c) + list.filterNot { it.id == c.id }).take(MAX_RECENTS)
+        (listOf(c) + list.filterNot { it.key == c.key }).take(MAX_RECENTS)
     }
 
     private suspend fun update(key: Preferences.Key<String>, f: (List<Channel>) -> List<Channel>) {

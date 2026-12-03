@@ -37,4 +37,11 @@ class UserPrefsTest {
         p.toggleFavorite(c)
         assertEquals(emptyList<Channel>(), p.favorites.first())
     }
+
+    @Test fun favorite_identity_survives_url_change() = runTest(UnconfinedTestDispatcher()) {
+        val p = prefs(this)
+        p.toggleFavorite(Channel("CRTV", "https://old/crtv.m3u8", tvgId = "CRTV.cm"))
+        p.toggleFavorite(Channel("CRTV", "https://new/crtv.m3u8", tvgId = "CRTV.cm"))
+        assertEquals(emptyList<Channel>(), p.favorites.first())
+    }
 }
