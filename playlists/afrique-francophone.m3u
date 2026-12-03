@@ -46,6 +46,8 @@ https://video1.getstreamhosting.com:1936/8042/8042/playlist.m3u8
 https://streamtv.cmediahosthosting.net:3836/live/myafroculturelive.m3u8
 #EXTINF:-1 tvg-id="BenieTV.ci" tvg-name="Benie TV" tvg-logo="https://i.imgur.com/7FXi05e.jpeg" tvg-country="CI" tvg-language="fra" group-title="🇨🇮 Côte d’Ivoire",Benie TV (720p)
 https://tv.voozmedia.fun/benietv/index.m3u8
+#EXTINF:-1 tvg-id="ChampionTV.ci" tvg-name="Champion TV" tvg-logo="https://i.imgur.com/WjHSrHN.png" tvg-country="CI" tvg-language="fra" group-title="🇨🇮 Côte d’Ivoire",Champion TV
+https://stream.berosat.live/hls/champion-tv/champion-tv.m3u8
 #EXTINF:-1 tvg-id="IvoireChannel.ci" tvg-name="Ivoire Channel" tvg-logo="https://i.imgur.com/gKbNqQv.png" tvg-country="CI" tvg-language="fra" group-title="🇨🇮 Côte d’Ivoire",Ivoire Channel (720p)
 https://video1.getstreamhosting.com:1936/8244/8244/playlist.m3u8
 #EXTINF:-1 tvg-id="MiracleTVPlus.ci" tvg-name="Miracle TV+" tvg-logo="https://i.imgur.com/AQ60OYO.png" tvg-country="CI" tvg-language="fra" group-title="🇨🇮 Côte d’Ivoire",Miracle TV+ (1080p)
@@ -85,7 +87,7 @@ https://cdn.live.easybroadcast.io/abr_corp/66_al24_u4yga6h/corp/66_al24_u4yga6h_
 #EXTINF:-1 tvg-id="AmouYazidTV.dz" tvg-name="Amou Yazid TV" tvg-logo="https://i.imgur.com/L8UPGPC.png" tvg-country="DZ" tvg-language="ara;fra" group-title="🇩🇿 Algérie",Amou Yazid TV (1080p)
 http://mkstream.servehttp.com:1940/AmouYazid/ay1/playlist.m3u8
 #EXTINF:-1 tvg-id="CNA.dz" tvg-name="CNA" tvg-logo="https://i.imgur.com/Ki3ySUE.png" tvg-country="DZ" tvg-language="ara;fra" group-title="🇩🇿 Algérie",CNA (360p)
-https://live.creacast.com/cna/smil:cna.smil/playlist.m3u8
+https://live.creacast.com/cna/stream/playlist.m3u8
 #EXTINF:-1 tvg-id="TV2.dz" tvg-name="TV2" tvg-logo="https://i.imgur.com/VEb631f.png" tvg-country="DZ" tvg-language="ara;fra;eng" group-title="🇩🇿 Algérie",TV2 (1080p)
 http://185.9.2.18/chid_347/index.m3u8
 #EXTINF:-1 tvg-id="GTV.gh" tvg-name="GTV" tvg-logo="https://i.imgur.com/5cFLWKO.png" tvg-country="GH" tvg-language="fra;eng" group-title="🇬🇭 Ghana" http-referrer="https://liveghanatv.com/",GTV (540p)
@@ -114,9 +116,9 @@ https://d2qh3gh0k5vp3v.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68
 #EXTVLCOPT:http-referrer=http://www.radio2m.ma/
 https://cdn-globecast.akamaized.net/live/eds/2m_monde/hls_video_ts_tuhawxpiemz257adfc/2m_monde.m3u8
 #EXTINF:-1 tvg-id="Medi1TVAfrique.ma" tvg-name="Medi1TV Afrique" tvg-logo="https://i.imgur.com/a20DHnj.png" tvg-country="MA" tvg-language="fra" group-title="🇲🇦 Maroc",Medi1TV Afrique (1080p)
-https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-afrique_tm7tu45/playlist_dvr.m3u8
+https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-afrique_tm7tu45/playlist.m3u8
 #EXTINF:-1 tvg-id="Medi1TVMaghreb.ma" tvg-name="Medi1TV Maghreb" tvg-logo="https://i.imgur.com/F5OFQsp.jpeg" tvg-country="MA" tvg-language="ara;fra" group-title="🇲🇦 Maroc",Medi1TV Maghreb (1080p)
-https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-maghreb_jnbspmg/playlist.m3u8
+https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-maghreb_jnbspmg/playlist_dvr.m3u8
 #EXTINF:-1 tvg-id="StoryChannelTV.ma" tvg-name="StoryChannel TV" tvg-logo="https://i.imgur.com/ZBV6xph.png" tvg-country="MA" tvg-language="fra;eng;kab" group-title="🇲🇦 Maroc",StoryChannel TV (720p)
 https://136044159.r.cdnsun.net/storychannel.m3u8
 #EXTINF:-1 tvg-id="ORTM1.ml" tvg-name="ORTM 1" tvg-logo="https://i.imgur.com/eKUpcls.png" tvg-country="ML" tvg-language="fra;bam" group-title="🇲🇱 Mali",ORTM 1
@@ -147,9 +149,9 @@ http://176.65.153.84:7013/play/a069/index.m3u8
 https://kali.vdopanel.com:3660/live/vj6jlam1rlive.m3u8
 #EXTINF:-1 tvg-id="NWEconomie.tg" tvg-name="NW Economie" tvg-logo="https://i.imgur.com/OmlFQa8.png" tvg-country="TG" tvg-language="fra" group-title="🇹🇬 Togo",NW Economie (576p)
 https://hls.newworldtv.com/nw-economie/video/live.m3u8
-#EXTINF:-1 tvg-id="NWInfo.tg" tvg-name="NW Info" tvg-logo="https://i.imgur.com/UDEY91v.png" tvg-country="TG" tvg-language="fra" group-title="🇹🇬 Togo",NW Info (1080p)
+#EXTINF:-1 tvg-id="NWInfo.tg" tvg-name="NW Info" tvg-logo="https://i.imgur.com/UDEY91v.png" tvg-country="TG" tvg-language="fra" group-title="🇹🇬 Togo",NW Info (576p)
 https://hls.newworldtv.com/nw-info/video/live.m3u8
-#EXTINF:-1 tvg-id="NWMagazine.tg" tvg-name="NW Magazine" tvg-logo="https://i.imgur.com/RZNJZYN.png" tvg-country="TG" tvg-language="fra" group-title="🇹🇬 Togo",NW Magazine (1080p)
+#EXTINF:-1 tvg-id="NWMagazine.tg" tvg-name="NW Magazine" tvg-logo="https://i.imgur.com/RZNJZYN.png" tvg-country="TG" tvg-language="fra" group-title="🇹🇬 Togo",NW Magazine (576p)
 https://hls.newworldtv.com/nw-magazine/video/live.m3u8
 #EXTINF:-1 tvg-id="RTJVA.tg" tvg-name="RT JVA" tvg-logo="https://i.imgur.com/Ja3HVLB.jpg" tvg-country="TG" tvg-language="fra" group-title="🇹🇬 Togo",RT JVA (720p)
 https://cdn140m.panaccess.com/HLS/RTVJA/index.m3u8
