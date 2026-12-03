@@ -12,6 +12,13 @@ premium_name_regex:
   - "\\bsupersport\\b"
   - "\\bdstv\\b"
   - "\\bshowmax\\b"
+# Exceptions : chaînes gratuites (avec publicité) de marques payantes, diffusées officiellement.
+premium_allow_regex:
+  - "\\bx\\s+pluto\\s+tv\\b"          # chaînes DAZN gratuites sur Pluto TV
+  - "\\bbein\\s+sports\\s+xtra\\b"    # chaîne gratuite (FAST) de beIN
+  - "\\bsky\\s+sports?\\s+news\\b"    # Sky Sports News, en clair
+  - "\\bdazn\\s+(combat|ringside)\\b"   # chaînes gratuites (FAST) de DAZN
+  - "\\bmi\\s+raza\\b"                  # sans lien avec Canal+
 premium_networks:
   - Canal+
   - Groupe Canal+

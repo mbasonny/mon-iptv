@@ -3,3 +3,11 @@ __pycache__/
 *.pyc
 site_dist/
 .pytest_cache/
+.superpowers/
+apk/
+*.jks
+local.properties
+.gradle/
+android/build/
+android/app/build/
+android/.idea/
