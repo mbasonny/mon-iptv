@@ -16,6 +16,7 @@ sealed interface Screen {
     data object Home : Screen
     data class Channels(val playlist: PlaylistInfo?, val special: Special? = null) : Screen
     data object Subscriptions : Screen
+    data object About : Screen
 }
 
 enum class Special(val title: String) { FAVORITES("Favoris"), RECENTS("Récents") }
@@ -33,6 +34,7 @@ class MainActivity : ComponentActivity() {
                     Screen.Home -> HomeScreen(open)
                     is Screen.Channels -> ChannelsScreen(s.playlist, s.special)
                     Screen.Subscriptions -> SubscriptionsScreen()
+                    Screen.About -> AboutScreen()
                 }
             }
         }

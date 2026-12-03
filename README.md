@@ -62,6 +62,7 @@ Le nombre de chaînes de chaque playlist est affiché sur la [page](https://mbas
 
 ## Application Android (téléphone et box Android TV)
 
+Application **gratuite, open source et sans publicité**, développée par **Sonny Mba** (mbasonny@gmail.com).
 Toutes les playlists déjà intégrées, un vrai lecteur (ExoPlayer), recherche, favoris, chaînes récentes,
 zapping à la télécommande, et un écran « Chaînes payantes » qui renvoie vers les plateformes officielles.
 
@@ -222,6 +223,11 @@ python -m http.server -d site_dist 8000            # puis http://localhost:8000
 | Hébergement | GitHub Pages (CDN, HTTPS) + copie des fichiers dans le dépôt |
 | Tests | `pytest` (filtres, exclusions, choix du meilleur flux, format M3U, HLS, période de grâce) ; JUnit côté Android |
 | Application | Kotlin 2.0, Jetpack Compose, Media3 ExoPlayer (HLS, en-têtes), OkHttp, DataStore, Coil ; minSdk 23 ; un APK téléphone + TV |
+
+## Auteur et licence
+
+Développé par **Sonny Mba** · mbasonny@gmail.com.
+Code sous [licence MIT](LICENSE) : libre de l'utiliser, le copier et le modifier. Gratuit, sans publicité.
 
 ## Mentions légales
 

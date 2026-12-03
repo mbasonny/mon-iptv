@@ -33,7 +33,6 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import io.github.mbasonny.moniptv.Services
-import io.github.mbasonny.moniptv.data.PlaylistInfo
 
 @Composable
 fun HomeScreen(open: (Screen) -> Unit) {
@@ -89,9 +88,15 @@ fun HomeScreen(open: (Screen) -> Unit) {
             val mod = if (p == playlists.first()) Modifier.focusRequester(first) else Modifier
             Tile(p.title, "${p.count} chaînes", Panel, mod) { open(Screen.Channels(p)) }
         }
-        item(span = { GridItemSpan(maxLineSpan) }) { Text("Chaînes payantes", color = Mute, fontSize = 14.sp, modifier = Modifier.padding(top = 10.dp)) }
+        item(span = { GridItemSpan(maxLineSpan) }) { Text("Plus", color = Mute, fontSize = 14.sp, modifier = Modifier.padding(top = 10.dp)) }
         item {
             Tile("Abonnements officiels", "Canal+ Afrique, beIN, DStv…", Color(0xFF3A2A06)) { open(Screen.Subscriptions) }
+        }
+        item {
+            Tile("À propos", "Gratuit, open source, sans pub", Panel) { open(Screen.About) }
+        }
+        item(span = { GridItemSpan(maxLineSpan) }) {
+            Text(CREDIT, color = Mute, fontSize = 13.sp, modifier = Modifier.padding(top = 18.dp))
         }
     }
 }
@@ -112,5 +117,3 @@ private fun Tile(title: String, subtitle: String, color: Color, modifier: Modifi
         Text(subtitle, color = Mute, fontSize = 13.sp, maxLines = 1, overflow = TextOverflow.Ellipsis)
     }
 }
-
-@Suppress("unused") private fun PlaylistInfo.label() = title
