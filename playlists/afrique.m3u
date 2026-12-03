@@ -36,6 +36,8 @@ https://live.tvcbenin.com/direct/729c37a1d3319ee21991227b1f84c687.sdp/playlist.m
 https://stream.berosat.live/hls/espoir-tv-stream/espoir-tv-stream.m3u8
 #EXTINF:-1 tvg-id="EVITV.cd" tvg-name="EVI TV" tvg-logo="https://i.imgur.com/fBc9JSM.png" tvg-country="CD" tvg-language="fra" group-title="🇨🇩 Congo-Kinshasa",EVI TV (720p)
 https://mistserver.evi-tv.com/hls/evi_tv_live/index.m3u8
+#EXTINF:-1 tvg-id="LollywoodHDTV.cd" tvg-name="Lollywood HD TV" tvg-logo="https://i.imgur.com/fQhrsdr.png" tvg-country="CD" tvg-language="fra" group-title="🇨🇩 Congo-Kinshasa",Lollywood HD TV
+https://stream.berosat.live/hls/lollywood-hd/lollywood-hd.m3u8
 #EXTINF:-1 tvg-id="RLPROTV.cd" tvg-name="RL PRO TV" tvg-logo="https://i.imgur.com/PIBtCEN.jpeg" tvg-country="CD" tvg-language="fra" group-title="🇨🇩 Congo-Kinshasa",RL PRO TV (480p)
 https://stream.berosat.live:19360/rlpro-tv/rlpro-tv.m3u8
 #EXTINF:-1 tvg-id="BebTV.cg" tvg-name="Beb TV" tvg-logo="https://i.imgur.com/3XOk1lP.jpeg" tvg-country="CG" tvg-language="fra" group-title="🇨🇬 Congo-Brazzaville",Beb TV (720p)
@@ -44,6 +46,8 @@ https://live-hls-qunv.livepush.io/live_cdn/em8A-kbzIfHqu73/index.m3u8
 https://vps122407.serveur-vps.net/hls/drtv.m3u8
 #EXTINF:-1 tvg-id="Esaie45Tele.cg" tvg-name="Esaie 45 Tele" tvg-logo="https://i.imgur.com/nc9QBnD.png" tvg-country="CG" tvg-language="fra" group-title="🇨🇬 Congo-Brazzaville",Esaie 45 Tele
 https://stream.berosat.live/hls/esaie45-tv/esaie45-tv.m3u8
+#EXTINF:-1 tvg-id="Evtele.cg" tvg-name="Ev-tele" tvg-logo="https://i.imgur.com/iBlXl2T.png" tvg-country="CG" tvg-language="fra" group-title="🇨🇬 Congo-Brazzaville",Ev-tele (720p)
+https://playtv4k.live/live/EVTELE/index.m3u8
 #EXTINF:-1 tvg-id="TeleCongo.cg" tvg-name="Tele Congo" tvg-logo="https://i.imgur.com/gbFtP14.png" tvg-country="CG" tvg-language="fra;mkw;lin" group-title="🇨🇬 Congo-Brazzaville",Tele Congo
 http://trn03.bozztv.com/gin-telecongo/index.m3u8
 #EXTINF:-1 tvg-id="7Info.ci" tvg-name="7 Info" tvg-logo="https://i.imgur.com/jcl1nNR.png" tvg-country="CI" tvg-language="fra" group-title="🇨🇮 Côte d’Ivoire",7 Info
@@ -214,7 +218,7 @@ http://149.100.11.252:8000/play/a065/index.m3u8
 #EXTINF:-1 tvg-id="ChadaTV.ma" tvg-name="Chada TV" tvg-logo="https://freebox.cdn.scw.iliad.fr/medium_Logo_chada_tv_2ee1412d38.png" tvg-country="MA" tvg-language="ara" group-title="🇲🇦 Maroc",Chada TV (720p)
 https://edge13.vedge.infomaniak.com/livecast/ik:chadatv/manifest.m3u8
 #EXTINF:-1 tvg-id="Medi1TVAfrique.ma" tvg-name="Medi1TV Afrique" tvg-logo="https://i.imgur.com/a20DHnj.png" tvg-country="MA" tvg-language="fra" group-title="🇲🇦 Maroc",Medi1TV Afrique (1080p)
-https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-afrique_tm7tu45/playlist.m3u8
+https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-afrique_tm7tu45/playlist_dvr.m3u8
 #EXTINF:-1 tvg-id="Medi1TVArabic.ma" tvg-name="Medi1TV Arabic" tvg-logo="https://i.imgur.com/3YsZPY6.jpeg" tvg-country="MA" tvg-language="ara" group-title="🇲🇦 Maroc",Medi1TV Arabic (1080p)
 https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-arabic_g90v4ec/playlist.m3u8
 #EXTINF:-1 tvg-id="Medi1TVMaghreb.ma" tvg-name="Medi1TV Maghreb" tvg-logo="https://i.imgur.com/F5OFQsp.jpeg" tvg-country="MA" tvg-language="ara;fra" group-title="🇲🇦 Maroc",Medi1TV Maghreb (1080p)
@@ -230,7 +234,7 @@ https://live.saharamedias.net:3317/live/shara24live.m3u8
 https://streaming.ecotv.co.mz/hls/index.m3u8
 #EXTINF:-1 tvg-id="ReinoInfantil.mz" tvg-name="Reino Infantil" tvg-logo="https://i.imgur.com/oAygpDw.png" tvg-country="MZ" tvg-language="por" group-title="🇲🇿 Mozambique",Reino Infantil
 https://www.khuwemultimedia.com/hls/reinoinfantiltv/reinoinfantiltv.m3u8
-#EXTINF:-1 tvg-id="TelevisaoAcademica.mz" tvg-name="Televisao Academica" tvg-logo="https://i.imgur.com/YmxGoPW.png" tvg-country="MZ" tvg-language="por" group-title="🇲🇿 Mozambique",Televisao Academica (720p)
+#EXTINF:-1 tvg-id="TelevisaoAcademica.mz" tvg-name="Televisao Academica" tvg-logo="https://i.imgur.com/YmxGoPW.png" tvg-country="MZ" tvg-language="por" group-title="🇲🇿 Mozambique",Televisao Academica (576p)
 https://stream-hls.castr-cdn.com/696393a1681ed8469d37aba8/live_9fb9b070eeea11f088034b4b9dd1fd84/index.m3u8
 #EXTINF:-1 tvg-id="TVM.mz" tvg-name="TVM" tvg-logo="https://i.imgur.com/Vqv7R3Y.png" tvg-country="MZ" tvg-language="por" group-title="🇲🇿 Mozambique",TVM
 https://stream.tvm.co.mz/hls/tvm/playlist.m3u8
@@ -306,7 +310,7 @@ https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_038/Stream/playlist.m3u
 #EXTINF:-1 tvg-id="TeleRegencyTV.ng" tvg-name="Tele Regency TV" tvg-logo="https://teleregency.tv/logo-white.png" tvg-country="NG" tvg-language="eng" group-title="🇳🇬 Nigéria",Tele Regency TV (1080p)
 https://streams.playtv.com.ng/Tele-Regency_TRTV/index.m3u8
 #EXTINF:-1 tvg-id="TVC.ng" tvg-name="TVC" tvg-logo="https://i.imgur.com/ReV8R5S.png" tvg-country="NG" tvg-language="eng" group-title="🇳🇬 Nigéria",TVC (1080p)
-http://212.5.144.156:8080/tvc/index.m3u8
+https://tvce.gridpapaservers.com/TVCSEPT/ngrp:myStream_all/playlist.m3u8
 #EXTINF:-1 tvg-id="UTVAfrica.ng" tvg-name="UTV Africa" tvg-logo="https://www.utvafrica.com/images/utv-logo.png" tvg-country="NG" tvg-language="eng" group-title="🇳🇬 Nigéria",UTV Africa (720p)
 https://oqgdro3xd4rm-hls-live.5centscdn.com/tfmediacastlivestreamUTV/8f263182c36c7e5c56a986bf770091e3.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="WaffiTV.ng" tvg-name="Waffi TV" tvg-logo="https://i.imgur.com/3uEuzVH.jpeg" tvg-country="NG" tvg-language="eng" group-title="🇳🇬 Nigéria",Waffi TV (240p)
@@ -456,6 +460,6 @@ https://sabctretalh.cdn.mangomolo.com/lehae/smil:lehae.stream.smil/master.m3u8
 #EXTINF:-1 tvg-id="SABCNews.za" tvg-name="SABC News" tvg-logo="https://i.imgur.com/liLta8j.png" tvg-country="ZA" tvg-language="eng" group-title="🇿🇦 Afrique du Sud",SABC News (1080p)
 https://sabconetanw.cdn.mangomolo.com/news/smil:news.stream.smil/master.m3u8
 #EXTINF:-1 tvg-id="WildEarth.za" tvg-name="WildEarth" tvg-logo="https://i.imgur.com/Vhv5gjN.png" tvg-country="ZA" tvg-language="eng" group-title="🇿🇦 Afrique du Sud",WildEarth (1080p)
-https://wildearth-ono.amagi.tv/playlist/amg01290-wildearth-oando/playlist.m3u8
+https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01290-wildearth-oando/playlist.m3u8
 #EXTINF:-1 tvg-id="YadahTV.zw" tvg-name="Yadah TV" tvg-logo="https://i.imgur.com/4BNVhoC.png" tvg-country="ZW" tvg-language="eng" group-title="🇿🇼 Zimbabwe",Yadah TV (480p)
 https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_018/Stream/playlist.m3u8
