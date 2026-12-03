@@ -46,4 +46,10 @@ class ChannelFilterTest {
         val perSearchMs = (System.nanoTime() - t0) / 20 / 1_000_000
         assertTrue("trop lent : $perSearchMs ms", perSearchMs < 15)
     }
+
+    @Test fun grouped_by_category_in_order() {
+        val g = ChannelFilter.grouped(list)
+        assertEquals(listOf("Films et séries", "Info", "Infos"), g.map { it.first })
+        assertEquals(listOf("Télé Sud", "CRTV News"), g[1].second.map { it.name })
+    }
 }

@@ -13,8 +13,8 @@ android {
         applicationId = "io.github.mbasonny.moniptv"
         minSdk = 23
         targetSdk = 35
-        versionCode = 1
-        versionName = "1.0.0"
+        versionCode = 2
+        versionName = "2.0.0"
         // Adresse des listes ; surchargeable pour tester : ./gradlew assembleDebug -PbaseUrl=http://127.0.0.1:8791/
         val baseUrl = (project.findProperty("baseUrl") as String?) ?: "https://mbasonny.github.io/mon-iptv/"
         buildConfigField("String", "BASE_URL", "\"$baseUrl\"")
@@ -53,7 +53,7 @@ dependencies {
     implementation(composeBom)
     implementation("androidx.compose.ui:ui")
     implementation("androidx.compose.material3:material3")
-    implementation("androidx.compose.material:material-icons-core")
+    implementation("androidx.compose.material:material-icons-extended")
     implementation("androidx.activity:activity-compose:1.9.3")
     implementation("androidx.lifecycle:lifecycle-runtime-compose:2.8.7")
     implementation("androidx.lifecycle:lifecycle-viewmodel-compose:2.8.7")

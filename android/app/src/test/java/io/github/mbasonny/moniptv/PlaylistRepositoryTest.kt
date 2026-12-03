@@ -74,4 +74,14 @@ class PlaylistRepositoryTest {
         assertNull(r.cachedSubscriptions())
         assertTrue(!File(dir, "app_index.json").exists())
     }
+
+    @Test fun custom_url_downloaded_and_cached_separately() = runTest {
+        server.enqueue(MockResponse().setBody("#EXTM3U\n#EXTINF:-1 group-title=\"Perso\",Ma chaîne\nhttps://s/perso.m3u8\n"))
+        val url = server.url("/ma/liste.m3u?user=x").toString()
+        val r = repo()
+        assertNull(r.cachedUrl(url))
+        assertEquals("Ma chaîne", r.refreshUrl(url).getOrThrow().single().name)
+        assertEquals("/ma/liste.m3u?user=x", server.takeRequest().path)
+        assertEquals("Perso", repo().cachedUrl(url)!!.single().group)
+    }
 }

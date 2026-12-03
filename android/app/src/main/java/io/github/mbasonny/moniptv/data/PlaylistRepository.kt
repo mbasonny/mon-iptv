@@ -22,6 +22,12 @@ class PlaylistRepository(private val client: OkHttpClient, private val cacheDir:
     fun cachedChannels(file: String): List<Channel>? = cached(file, M3uParser::parse)
     suspend fun refreshChannels(file: String): Result<List<Channel>> = refresh(file, M3uParser::parse)
 
+    /** Liste IPTV personnelle (adresse complète choisie par l'utilisateur). */
+    fun cachedUrl(url: String): List<Channel>? = cached(customPath(url), M3uParser::parse)
+    suspend fun refreshUrl(url: String): Result<List<Channel>> = refresh(customPath(url), M3uParser::parse, fullUrl = url)
+
+    private fun customPath(url: String) = "perso/" + Integer.toHexString(url.hashCode()) + ".m3u"
+
     fun cachedSubscriptions(): List<Subscription>? = cached("app/abonnements.json", ::decodeSubs)
     suspend fun refreshSubscriptions(): Result<List<Subscription>> = refresh("app/abonnements.json", ::decodeSubs)
 
@@ -38,9 +44,9 @@ class PlaylistRepository(private val client: OkHttpClient, private val cacheDir:
     }
 
     /** Télécharge, vérifie que le contenu se lit, puis remplace la copie locale (écriture atomique). */
-    private suspend fun <T> refresh(path: String, decode: (String) -> T): Result<T> = withContext(Dispatchers.IO) {
+    private suspend fun <T> refresh(path: String, decode: (String) -> T, fullUrl: String? = null): Result<T> = withContext(Dispatchers.IO) {
         runCatching {
-            val text = client.newCall(Request.Builder().url(base + path).build()).execute().use { r ->
+            val text = client.newCall(Request.Builder().url(fullUrl ?: (base + path)).build()).execute().use { r ->
                 if (!r.isSuccessful) throw IOException("HTTP ${r.code}")
                 r.body?.string() ?: throw IOException("réponse vide")
             }

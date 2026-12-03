@@ -41,36 +41,16 @@ import io.github.mbasonny.moniptv.data.Subscription
 import io.github.mbasonny.moniptv.domain.SubscriptionIntents
 import io.github.mbasonny.moniptv.domain.Target
 
+/** Liste des abonnements officiels (section de Réglages). */
 @Composable
-fun SubscriptionsScreen() {
+fun SubscriptionsSection() {
     val context = LocalContext.current
     val services = Services.get(context)
     var subs by remember { mutableStateOf(services.repo.cachedSubscriptions() ?: emptyList()) }
-    val first = remember { FocusRequester() }
     LaunchedEffect(Unit) { services.repo.refreshSubscriptions().onSuccess { subs = it } }
-    LaunchedEffect(subs.isNotEmpty()) { if (subs.isNotEmpty()) runCatching { first.requestFocus() } }
-
-    LazyVerticalGrid(
-        columns = GridCells.Adaptive(340.dp),
-        modifier = Modifier.fillMaxSize().background(Bg),
-        contentPadding = PaddingValues(horizontal = 32.dp, vertical = 24.dp),
-        horizontalArrangement = Arrangement.spacedBy(16.dp),
-        verticalArrangement = Arrangement.spacedBy(16.dp),
-    ) {
-        item(span = { GridItemSpan(maxLineSpan) }) {
-            Column {
-                Text("Chaînes payantes", color = Color.White, fontSize = 28.sp, fontWeight = FontWeight.Bold)
-                Text(
-                    "Abonne-toi directement chez le fournisseur (paiement sur sa plateforme, Mobile Money quand il le propose), " +
-                        "puis regarde dans son application officielle.",
-                    color = Mute, fontSize = 15.sp, modifier = Modifier.padding(top = 6.dp),
-                )
-                if (subs.isEmpty()) Text("Chargement…", color = Mute, modifier = Modifier.padding(top = 16.dp))
-            }
-        }
-        items(subs, key = { it.name }) { s ->
-            SubscriptionCard(s, if (s == subs.first()) Modifier.focusRequester(first) else Modifier) { open(context, it) }
-        }
+    Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
+        if (subs.isEmpty()) Text("Chargement…", color = Mute)
+        subs.forEach { s -> SubscriptionCard(s, Modifier) { open(context, it) } }
     }
 }
 
@@ -78,10 +58,10 @@ fun SubscriptionsScreen() {
 private fun SubscriptionCard(s: Subscription, firstButton: Modifier, open: (Target) -> Unit) {
     val context = LocalContext.current
     Column(
-        Modifier.fillMaxWidth().background(Panel, RoundedCornerShape(14.dp)).padding(18.dp),
+        Modifier.fillMaxWidth().background(Surface1, RoundedCornerShape(16.dp)).padding(18.dp),
         verticalArrangement = Arrangement.spacedBy(6.dp),
     ) {
-        Text(s.name, color = Color.White, fontSize = 20.sp, fontWeight = FontWeight.SemiBold)
+        Text(s.name, color = Ink, fontSize = 18.sp, fontWeight = FontWeight.Bold)
         if (s.includes.isNotBlank()) Text(s.includes, color = Mute, fontSize = 14.sp)
         if (s.where.isNotBlank()) Text("Où : ${s.where}", color = Mute, fontSize = 14.sp)
         Row(horizontalArrangement = Arrangement.spacedBy(10.dp), modifier = Modifier.padding(top = 8.dp)) {
@@ -89,7 +69,7 @@ private fun SubscriptionCard(s: Subscription, firstButton: Modifier, open: (Targ
                 onClick = { open(SubscriptionIntents.subscribe(s)) },
                 colors = ButtonDefaults.buttonColors(containerColor = Accent, contentColor = Color.Black),
                 modifier = firstButton.focusBorder(24),
-            ) { Text("S'abonner") }
+            ) { Text("S'abonner (site officiel)", fontWeight = FontWeight.Bold) }
             OutlinedButton(
                 onClick = { open(SubscriptionIntents.watch(s, { isInstalled(context, it) }, hasStore(context))) },
                 modifier = Modifier.focusBorder(24),
