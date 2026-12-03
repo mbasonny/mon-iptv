@@ -15,6 +15,9 @@ android {
         targetSdk = 35
         versionCode = 1
         versionName = "1.0.0"
+        // Adresse des listes ; surchargeable pour tester : ./gradlew assembleDebug -PbaseUrl=http://127.0.0.1:8791/
+        val baseUrl = (project.findProperty("baseUrl") as String?) ?: "https://mbasonny.github.io/mon-iptv/"
+        buildConfigField("String", "BASE_URL", "\"$baseUrl\"")
     }
 
     signingConfigs {
@@ -42,7 +45,7 @@ android {
         targetCompatibility = JavaVersion.VERSION_17
     }
     kotlinOptions { jvmTarget = "17" }
-    buildFeatures { compose = true }
+    buildFeatures { compose = true; buildConfig = true }
 }
 
 dependencies {
