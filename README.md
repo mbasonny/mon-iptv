@@ -60,6 +60,34 @@ Le nombre de chaînes de chaque playlist est affiché sur la [page](https://mbas
 
 ---
 
+## Application Android (téléphone et box Android TV)
+
+Application **gratuite, open source et sans publicité**, développée par **Sonny Mba** (mbasonny@gmail.com).
+Toutes les playlists déjà intégrées, un vrai lecteur (ExoPlayer), recherche, favoris, chaînes récentes,
+zapping à la télécommande, et un écran « Chaînes payantes » qui renvoie vers les plateformes officielles.
+
+**Lien de téléchargement (toujours la dernière version) :**
+
+```
+https://github.com/mbasonny/mon-iptv/releases/latest/download/mon-iptv.apk
+```
+
+| Appareil | Installation |
+|---|---|
+| Téléphone Android | Ouvre le lien, télécharge, puis autorise « Installer des applis inconnues » quand Android le demande. |
+| Box Android TV, Google TV, Fire TV | Installe l'appli gratuite **Downloader** (Play Store / Amazon), tape le lien ci-dessus, installe. Autorise Downloader dans *Paramètres → Sécurité → Sources inconnues* si demandé. |
+
+L'appli lit ses listes sur GitHub Pages : elle suit les mises à jour quotidiennes sans réinstallation,
+et garde une copie sur l'appareil pour s'ouvrir instantanément, même hors ligne.
+
+Télécommande : flèches pour naviguer, OK pour ouvrir, **haut/bas pendant la lecture pour zapper**,
+OK pour afficher le nom de la chaîne, touche **Menu** (ou appui long au toucher) pour ajouter aux favoris.
+
+Code : [`android/`](android/) (Kotlin, Jetpack Compose, Media3 ExoPlayer). Nouvelle version :
+`git tag app-v1.0.1 && git push origin app-v1.0.1` (le workflow *Application Android* teste, signe et publie l'APK).
+
+---
+
 ## Installer en 1 minute
 
 | Appareil | Application conseillée | Où coller le lien |
@@ -193,7 +221,13 @@ python -m http.server -d site_dist 8000            # puis http://localhost:8000
 | Page | HTML/CSS/JS sans framework, une seule page, responsive, mode sombre, `hls.js` chargé à la demande pour l'aperçu |
 | Automatisation | GitHub Actions (cron quotidien, tests, build, commit des playlists) |
 | Hébergement | GitHub Pages (CDN, HTTPS) + copie des fichiers dans le dépôt |
-| Tests | `pytest` (filtres, exclusions, choix du meilleur flux, format M3U, HLS, période de grâce) |
+| Tests | `pytest` (filtres, exclusions, choix du meilleur flux, format M3U, HLS, période de grâce) ; JUnit côté Android |
+| Application | Kotlin 2.0, Jetpack Compose, Media3 ExoPlayer (HLS, en-têtes), OkHttp, DataStore, Coil ; minSdk 23 ; un APK téléphone + TV |
+
+## Auteur et licence
+
+Développé par **Sonny Mba** · mbasonny@gmail.com.
+Code sous [licence MIT](LICENSE) : libre de l'utiliser, le copier et le modifier. Gratuit, sans publicité.
 
 ## Mentions légales
 

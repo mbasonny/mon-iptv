@@ -125,3 +125,31 @@ def test_grace_keeps_recently_working_stream():
     ok = s(url="https://new/3.m3u8", status="ok")
     h2 = build.update_history([ok], hist, today)
     assert "https://old/2.m3u8" not in h2 and h2["https://new/3.m3u8"] == "2026-12-02"
+
+
+def test_app_json_written(tmp_path):
+    import json
+    pls = [{"file": "cameroun.m3u", "title": "Cameroun", "description": "CM", "count": 13,
+            "url": "https://x/cameroun.m3u", "legacy": False, "qr": "<svg/>"},
+           {"file": "playlist_afrique.m3u", "title": "Ancien", "description": "", "count": 9,
+            "url": "https://x/playlist_afrique.m3u", "legacy": True, "qr": ""}]
+    subs = [{"name": "CANAL+ Afrique", "includes": "A+", "where": "CM", "how": "app", "url": "https://c",
+             "app_name": "myCANAL", "app_package": "com.canal.android.canal"},
+            {"name": "StarTimes", "includes": "x", "where": "y", "how": "z", "url": "https://s",
+             "app_name": "StarTimes ON"}]
+    build.write_app_json(tmp_path, pls, {"updated": "2026-12-03 04:12 UTC"}, subs)
+    idx = json.loads((tmp_path / "app" / "index.json").read_text())
+    assert idx["updated"] == "2026-12-03 04:12 UTC"
+    assert idx["playlists"] == [{"file": "cameroun.m3u", "title": "Cameroun", "description": "CM",
+                                 "count": 13, "url": "https://x/cameroun.m3u"}]
+    ab = json.loads((tmp_path / "app" / "abonnements.json").read_text())
+    assert ab[0]["app_package"] == "com.canal.android.canal"
+    assert ab[1]["app_package"] is None and ab[1]["app_name"] == "StarTimes ON"
+    assert set(ab[1]) == {"name", "includes", "where", "how", "url", "app_name", "app_package"}
+
+
+def test_free_channels_of_premium_brands_are_kept():
+    for free in ("beIN SPORTS XTRA", "DAZN Darts x Pluto TV", "DAZN Combat", "Sky Sports News", "Mi Raza Canal Plus"):
+        assert CAT.excluded(s(name=free)) is None, free
+    for paid in ("beIN Sports 1", "Canal+ Sport", "Sky Cinema Uno", "DAZN 1"):
+        assert CAT.excluded(s(name=paid)) == "bouquet payant", paid

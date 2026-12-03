@@ -43,6 +43,7 @@ class Catalog:
         self.channels = meta.get("channels_by_id", {})
         self.blocked = {b["channel"] for b in meta.get("blocklist", [])}
         self.premium = [re.compile(p, re.I) for p in excl.get("premium_name_regex", [])]
+        self.premium_allow = [re.compile(p, re.I) for p in excl.get("premium_allow_regex") or []]
         self.premium_net = {n.casefold() for n in excl.get("premium_networks", [])}
         self.blocked_domains = set(excl.get("blocked_domains") or [])
         self.country_names = {c["code"]: c["name"] for c in meta.get("countries", [])}
@@ -66,6 +67,8 @@ class Catalog:
             return "liste noire iptv-org"
         if ch and (ch.get("is_nsfw") or ch.get("closed")):
             return "adulte ou fermée"
+        if any(p.search(s.name) for p in self.premium_allow):
+            return None
         if any(p.search(s.name) for p in self.premium):
             return "bouquet payant"
         nets = {(ch or {}).get("network") or ""} | set((ch or {}).get("owners") or [])
@@ -203,6 +206,22 @@ def qr_svg(url: str) -> str:
     return segno.make(url, error="m").svg_inline(scale=4, border=2, dark="#0b1f4b")
 
 
+APK_URL = "https://github.com/mbasonny/mon-iptv/releases/latest/download/mon-iptv.apk"
+SUB_KEYS = ("name", "includes", "where", "how", "url", "app_name", "app_package")
+
+
+def write_app_json(out: Path, pls: list[dict], stats: dict, subs: list[dict]) -> None:
+    """Données lues par l'application Android (sans les anciens liens ni les QR codes)."""
+    app = out / "app"
+    app.mkdir(parents=True, exist_ok=True)
+    index = {"updated": stats["updated"],
+             "playlists": [{k: p[k] for k in ("file", "title", "description", "count", "url")}
+                           for p in pls if not p.get("legacy")]}
+    (app / "index.json").write_text(json.dumps(index, ensure_ascii=False), encoding="utf-8")
+    (app / "abonnements.json").write_text(
+        json.dumps([{k: sub.get(k) for k in SUB_KEYS} for sub in subs], ensure_ascii=False), encoding="utf-8")
+
+
 def write_site(out: Path, cfg: dict, chosen: list[Stream], pl_counts: dict, stats: dict, cat: Catalog, fr_names: dict):
     base = cfg["base_url"].rstrip("/")
     pls = []
@@ -218,7 +237,10 @@ def write_site(out: Path, cfg: dict, chosen: list[Stream], pl_counts: dict, stat
         "ms": s.latency_ms or 0, "st": s.status, "u": s.url,
     } for s in sorted(chosen, key=lambda s: sources.normalize(s.name))]
     (out / "channels.json").write_text(json.dumps(channels, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
-    data = {"playlists": pls, "stats": stats, "abonnements": load_yaml("abonnements.yaml"), "base": base}
+    subs = load_yaml("abonnements.yaml")
+    write_app_json(out, pls, stats, subs)
+    data = {"playlists": pls, "stats": stats, "abonnements": subs, "base": base,
+            "apk": APK_URL, "app_qr": qr_svg(APK_URL)}
     tpl = (ROOT / "site" / "index.html").read_text(encoding="utf-8")
     page = tpl.replace("/*__DATA__*/null", json.dumps(data, ensure_ascii=False).replace("</", "<\\/"))
     (out / "index.html").write_text(page, encoding="utf-8")
