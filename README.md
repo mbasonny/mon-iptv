@@ -60,11 +60,18 @@ Le nombre de chaînes de chaque playlist est affiché sur la [page](https://mbas
 
 ---
 
-## Application Android (téléphone et box Android TV)
+## Application Android AutereTv (téléphone et box Android TV)
 
 Application **gratuite, open source et sans publicité**, développée par **Sonny Mba** (mbasonny@gmail.com).
-Toutes les playlists déjà intégrées, un vrai lecteur (ExoPlayer), recherche, favoris, chaînes récentes,
-zapping à la télécommande, et un écran « Chaînes payantes » qui renvoie vers les plateformes officielles.
+Quatre onglets :
+
+- **Accueil** : présentation et accès direct à la TV.
+- **TV** : les chaînes de la catégorie choisie, groupées par thème, avec recherche, favoris et récents.
+  Lecteur avec chaîne précédente / suivante, pause, muet, format d'image, plein écran et favori.
+- **Réglages** : choisir sa catégorie (Tout, Afrique, Cameroun, Europe, Francophone…), utiliser
+  sa propre liste IPTV par lien M3U, abonnements officiels (chaînes payantes), et **Réinitialiser**.
+  Les choix restent enregistrés jusqu'à la réinitialisation.
+- **À propos** : contact, code source, et dons (Interac ou PayPal) pour soutenir le projet.
 
 **Lien de téléchargement (toujours la dernière version) :**
 
@@ -80,11 +87,11 @@ https://github.com/mbasonny/mon-iptv/releases/latest/download/mon-iptv.apk
 L'appli lit ses listes sur GitHub Pages : elle suit les mises à jour quotidiennes sans réinstallation,
 et garde une copie sur l'appareil pour s'ouvrir instantanément, même hors ligne.
 
-Télécommande : flèches pour naviguer, OK pour ouvrir, **haut/bas pendant la lecture pour zapper**,
-OK pour afficher le nom de la chaîne, touche **Menu** (ou appui long au toucher) pour ajouter aux favoris.
+Télécommande : flèches pour naviguer, OK pour ouvrir, **haut/bas pendant la lecture pour zapper**
+(quand les commandes sont masquées), OK pour afficher les commandes, touche **Menu** (ou appui long au toucher) pour ajouter aux favoris.
 
 Code : [`android/`](android/) (Kotlin, Jetpack Compose, Media3 ExoPlayer). Nouvelle version :
-`git tag app-v1.0.1 && git push origin app-v1.0.1` (le workflow *Application Android* teste, signe et publie l'APK).
+`git tag app-v2.0.1 && git push origin app-v2.0.1` (le workflow *Application Android* teste, signe et publie l'APK).
 
 ---
 

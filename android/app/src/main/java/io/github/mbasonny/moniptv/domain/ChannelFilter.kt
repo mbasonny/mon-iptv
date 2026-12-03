@@ -15,6 +15,10 @@ object ChannelFilter {
         return list.filter { (group == null || it.group == group) && (q.isEmpty() || normalize(it.name).contains(q)) }
     }
 
+    /** Chaînes rangées par catégorie (ordre alphabétique des catégories, ordre d'origine des chaînes). */
+    fun grouped(list: List<Channel>): List<Pair<String, List<Channel>>> =
+        list.groupBy { it.group }.toList().sortedBy { normalize(it.first) }
+
     fun groups(list: List<Channel>): List<String> =
         list.map { it.group }.distinct().sortedBy { normalize(it) }
 

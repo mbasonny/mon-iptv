@@ -3,6 +3,7 @@ package io.github.mbasonny.moniptv
 import androidx.datastore.preferences.core.PreferenceDataStoreFactory
 import io.github.mbasonny.moniptv.data.Channel
 import io.github.mbasonny.moniptv.data.UserPrefs
+import io.github.mbasonny.moniptv.domain.Source
 import java.io.File
 import java.nio.file.Files
 import kotlinx.coroutines.flow.first
@@ -43,5 +44,16 @@ class UserPrefsTest {
         p.toggleFavorite(Channel("CRTV", "https://old/crtv.m3u8", tvgId = "CRTV.cm"))
         p.toggleFavorite(Channel("CRTV", "https://new/crtv.m3u8", tvgId = "CRTV.cm"))
         assertEquals(emptyList<Channel>(), p.favorites.first())
+    }
+
+    @Test fun source_saved_until_reset() = runTest(UnconfinedTestDispatcher()) {
+        val p = prefs(this)
+        assertEquals(Source.DEFAULT, p.source.first())
+        p.setSource(Source.CustomUrl("http://ex.com/l.m3u"))
+        assertEquals(Source.CustomUrl("http://ex.com/l.m3u"), p.source.first())
+        p.toggleFavorite(Channel("A", "u1"))
+        p.resetSettings()
+        assertEquals(Source.DEFAULT, p.source.first())
+        assertEquals(1, p.favorites.first().size) // la réinitialisation ne touche pas aux favoris
     }
 }
