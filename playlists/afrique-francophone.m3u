@@ -15,6 +15,8 @@ https://srtblive.streamakaci.tv/ortb/ortb2-multi/playlist_dvr.m3u8
 https://stream.beninwebtv.bj/2/live/stream.m3u8
 #EXTINF:-1 tvg-id="DaabaaruTV.bj" tvg-name="Daabaaru TV" tvg-logo="https://i.imgur.com/G4niWUp.png" tvg-country="BJ" tvg-language="fra" group-title="🇧🇯 Bénin",Daabaaru TV (720p)
 https://tv.daabaaru.bj/hls/live.m3u8
+#EXTINF:-1 tvg-id="DigitalChannel.bj" tvg-name="Digital Channel" tvg-logo="https://digitalchannel.bj/wp-content/uploads/2025/03/cropped-logo-192x192.png" tvg-country="BJ" tvg-language="fra" group-title="🇧🇯 Bénin",Digital Channel (480p)
+https://stream.digitalchannel.bj/live/ds_64de185c18c9d786a760f01e0e592348.m3u8
 #EXTINF:-1 tvg-id="EdenTV.bj" tvg-name="Eden TV" tvg-logo="https://i.imgur.com/4ClnG0x.png" tvg-country="BJ" tvg-language="fra;ayb;fon" group-title="🇧🇯 Bénin",Eden TV (540p)
 https://rtmp.edentv.bj/hls/stream.m3u8
 #EXTINF:-1 tvg-id="ICONETV.bj" tvg-name="ICONE TV" tvg-logo="https://i.imgur.com/Aws11wj.jpeg" tvg-country="BJ" tvg-language="fra" group-title="🇧🇯 Bénin",ICONE TV (1080p)
@@ -74,7 +76,7 @@ https://live1.acangroup.org:1929/publiclive/crtv_news/playlist.m3u8
 #EXTINF:-1 tvg-id="CRTVSportsandEntertainment.cm" tvg-name="CRTV Sports and Entertainment" tvg-logo="https://i.imgur.com/DiIei9F.png" tvg-country="CM" tvg-language="fra" group-title="🇨🇲 Cameroun" http-referrer="https://crtv.cm/live/crtv-sport",CRTV Sports and Entertainment (1080p)
 #EXTVLCOPT:http-referrer=https://crtv.cm/live/crtv-sport
 https://live1.acangroup.org:1929/publiclive/crtv_sport/playlist.m3u8
-#EXTINF:-1 tvg-id="DreamChannel.cm" tvg-name="Dream Channel" tvg-logo="https://i.ibb.co/2yCGTLP/download-65.jpg" tvg-country="CM" tvg-language="fra" group-title="🇨🇲 Cameroun",Dream Channel (720p)
+#EXTINF:-1 tvg-id="DreamChannel.cm" tvg-name="Dream Channel" tvg-logo="https://i.ibb.co/2yCGTLP/download-65.jpg" tvg-country="CM" tvg-language="fra" group-title="🇨🇲 Cameroun",Dream Channel (480p)
 https://webtv.dreamtv.cm/memfs/e4f1dd84-8a47-4164-add4-d024efd9a1fa.m3u8
 #EXTINF:-1 tvg-id="ForYouTV.cm" tvg-name="For You TV" tvg-logo="https://i.imgur.com/1oMboXL.png" tvg-country="CM" tvg-language="fra;eng" group-title="🇨🇲 Cameroun",For You TV
 https://stream.az-multimedia.com:3325/live/foryoutvlive.m3u8
@@ -122,7 +124,7 @@ https://cdn-globecast.akamaized.net/live/eds/2m_monde/hls_video_ts_tuhawxpiemz25
 #EXTINF:-1 tvg-id="Medi1TVAfrique.ma" tvg-name="Medi1TV Afrique" tvg-logo="https://i.imgur.com/a20DHnj.png" tvg-country="MA" tvg-language="fra" group-title="🇲🇦 Maroc",Medi1TV Afrique (1080p)
 https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-afrique_tm7tu45/playlist.m3u8
 #EXTINF:-1 tvg-id="Medi1TVMaghreb.ma" tvg-name="Medi1TV Maghreb" tvg-logo="https://i.imgur.com/F5OFQsp.jpeg" tvg-country="MA" tvg-language="ara;fra" group-title="🇲🇦 Maroc",Medi1TV Maghreb (1080p)
-https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-maghreb_jnbspmg/playlist.m3u8
+https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-maghreb_jnbspmg/playlist_dvr.m3u8
 #EXTINF:-1 tvg-id="StoryChannelTV.ma" tvg-name="StoryChannel TV" tvg-logo="https://i.imgur.com/ZBV6xph.png" tvg-country="MA" tvg-language="fra;eng;kab" group-title="🇲🇦 Maroc",StoryChannel TV (720p)
 https://136044159.r.cdnsun.net/storychannel.m3u8
 #EXTINF:-1 tvg-id="ORTM1.ml" tvg-name="ORTM 1" tvg-logo="https://i.imgur.com/eKUpcls.png" tvg-country="ML" tvg-language="fra;bam" group-title="🇲🇱 Mali",ORTM 1
@@ -131,10 +133,10 @@ https://cs2.push2stream.com/ORTM-DVR/playlist.m3u8
 https://mediaserver1.castpin.com/hls/taltv/index.m3u8
 #EXTINF:-1 tvg-id="TeleSahel.ne" tvg-name="Tele Sahel" tvg-logo="https://i.imgur.com/vboq428.png" tvg-country="NE" tvg-language="fra;hau;dje" group-title="🇳🇪 Niger",Tele Sahel (1080p)
 https://mediaserver1.castpin.com/hls/telesahel/index.m3u8
-#EXTINF:-1 tvg-id="KC2.rw" tvg-name="KC2" tvg-logo="https://i.imgur.com/PsYPzNc.png" tvg-country="RW" tvg-language="eng;kin;fra" group-title="🇷🇼 Rwanda",KC2 (480p)
+#EXTINF:-1 tvg-id="KC2.rw" tvg-name="KC2" tvg-logo="https://i.imgur.com/PsYPzNc.png" tvg-country="RW" tvg-language="eng;kin;fra" group-title="🇷🇼 Rwanda",KC2 (720p)
 https://5c46fa289c89f.streamlock.net/kc2/kc2/chunklist.m3u8
 #EXTINF:-1 tvg-id="RwandaTV.rw" tvg-name="Rwanda TV" tvg-logo="https://i.imgur.com/4nbGvxW.png" tvg-country="RW" tvg-language="eng;kin;fra" group-title="🇷🇼 Rwanda",Rwanda TV (1080p)
-https://5c46fa289c89f.streamlock.net/rtv25/rtv/playlist.m3u8
+http://197.243.19.131:1935/rtv25/rtv/chunklist.m3u8
 #EXTINF:-1 tvg-id="A2iMusic.sn" tvg-name="A2i Music" tvg-logo="https://i.imgur.com/Fykhzxh.jpg" tvg-country="SN" tvg-language="wol;fra" group-title="🇸🇳 Sénégal",A2i Music (720p)
 https://stream.sen-gt.com/A2iMusic/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="A2iReligion.sn" tvg-name="A2i Religion" tvg-logo="https://i.imgur.com/54WrwyN.jpg" tvg-country="SN" tvg-language="wol;fra" group-title="🇸🇳 Sénégal",A2i Religion (1080p)
@@ -147,6 +149,8 @@ https://acasmedia6.acangroup.org/gmstv/gmstv_output/playlist.m3u8
 https://stream.sen-gt.com/Mbacke/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="SenewebTV.sn" tvg-name="Seneweb TV" tvg-logo="https://i.imgur.com/i9P2qjs.png" tvg-country="SN" tvg-language="fra" group-title="🇸🇳 Sénégal",Seneweb TV
 https://vdo2.pro-fhi.net:3297/stream/play.m3u8
+#EXTINF:-1 tvg-id="SenJeunesTV.sn" tvg-name="SenJeunes TV" tvg-logo="https://i.imgur.com/MeCSPsI.jpg" tvg-country="SN" tvg-language="fra" group-title="🇸🇳 Sénégal",SenJeunes TV (480p)
+https://stream.sen-gt.com/senjeunestv/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="TeleTchad.td" tvg-name="Tele Tchad" tvg-logo="https://i.imgur.com/udSzfHD.png" tvg-country="TD" tvg-language="fra;ara" group-title="🇹🇩 Tchad",Tele Tchad
 http://176.65.153.84:7013/play/a069/index.m3u8
 #EXTINF:-1 tvg-id="ChandelTV.tg" tvg-name="Chandel TV" tvg-logo="https://i.imgur.com/jQO7dVE.png" tvg-country="TG" tvg-language="fra" group-title="🇹🇬 Togo",Chandel TV (720p)
