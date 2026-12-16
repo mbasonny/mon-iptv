@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-16 00:35 UTC",
+ "updated": "2026-12-16 15:35 UTC",
  "checked": true,
  "candidates": 20024,
- "channels": 11952,
+ "channels": 11978,
  "status": {
-  "ok": 14711,
-  "dead": 2421,
-  "timeout": 1389,
-  "geo": 1503
+  "ok": 14732,
+  "dead": 2415,
+  "timeout": 1383,
+  "geo": 1494
  },
  "excluded": {
   "bouquet payant": 64,
@@ -21,34 +21,34 @@
  },
  "regions": {
   "International": 1519,
-  "Amériques": 3942,
-  "Europe": 4114,
-  "Afrique": 263,
-  "Asie": 1580,
+  "Amériques": 3951,
+  "Europe": 4122,
+  "Afrique": 264,
+  "Asie": 1585,
   "Moyen-Orient": 472,
-  "Océanie": 62
+  "Océanie": 65
  },
  "playlists": {
-  "tout.m3u": 10999,
-  "afrique.m3u": 263,
+  "tout.m3u": 11027,
+  "afrique.m3u": 264,
   "cameroun.m3u": 13,
-  "afrique-francophone.m3u": 84,
-  "europe.m3u": 3603,
-  "ameriques.m3u": 3701,
-  "moyen-orient-asie.m3u": 1987,
-  "francophone.m3u": 365,
-  "anglophone.m3u": 2519,
+  "afrique-francophone.m3u": 85,
+  "europe.m3u": 3616,
+  "ameriques.m3u": 3709,
+  "moyen-orient-asie.m3u": 1993,
+  "francophone.m3u": 366,
+  "anglophone.m3u": 2523,
   "novelas.m3u": 24,
-  "sport.m3u": 460,
-  "info.m3u": 996,
-  "films-series.m3u": 1069,
-  "jeunesse.m3u": 497,
-  "musique.m3u": 669,
-  "documentaires.m3u": 616,
-  "divertissement.m3u": 1065,
-  "religion.m3u": 691,
-  "hd.m3u": 7359,
-  "playlist_afrique.m3u": 2837,
-  "playlist_bouquet.m3u": 2837
+  "sport.m3u": 461,
+  "info.m3u": 997,
+  "films-series.m3u": 1076,
+  "jeunesse.m3u": 500,
+  "musique.m3u": 673,
+  "documentaires.m3u": 619,
+  "divertissement.m3u": 1069,
+  "religion.m3u": 694,
+  "hd.m3u": 7372,
+  "playlist_afrique.m3u": 2842,
+  "playlist_bouquet.m3u": 2842
  }
 }
