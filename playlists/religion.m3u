@@ -33,8 +33,8 @@ https://streamfi-alphadgtl1.zettawiseroutes.com:8181/hls/stream_hd720.m3u8
 https://streamfi-dreamtv1.zettawiseroutes.com:8181/hls/stream.m3u8
 #EXTINF:-1 tvg-id="Esaie45Tele.cg" tvg-name="Esaie 45 Tele" tvg-logo="https://i.imgur.com/nc9QBnD.png" tvg-country="CG" tvg-language="fra" group-title="Afrique",Esaie 45 Tele
 https://stream.berosat.live/hls/esaie45-tv/esaie45-tv.m3u8
-#EXTINF:-1 tvg-id="FaithAfrica.za" tvg-name="Faith Africa" tvg-logo="https://i.imgur.com/yAZE7aU.png" tvg-country="ZA" tvg-language="eng" group-title="Afrique",Faith Africa (1080p)
-https://faithnow-hls.secdn.net/faithnow-holland-channel/play/FaithAfrica.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="FaithAfrica.za" tvg-name="Faith Africa" tvg-logo="https://i.imgur.com/yAZE7aU.png" tvg-country="ZA" tvg-language="eng" group-title="Afrique",Faith Africa (576p)
+https://cdn.freevisiontv.co.za/sttv/smil:faith.stream.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="FlameTV.ng" tvg-name="Flame TV" tvg-logo="https://i.imgur.com/ORKcnzr.png" tvg-country="NG" tvg-language="eng" group-title="Afrique",Flame TV (480p)
 https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_010/Stream/playlist.m3u8
 #EXTINF:-1 tvg-id="GloriousTimesTV.ug" tvg-name="Glorious Times TV" tvg-logo="https://i.imgur.com/F3sH2Zt.jpeg" tvg-country="UG" tvg-language="eng;lug" group-title="Afrique",Glorious Times TV (1080p)
@@ -125,8 +125,8 @@ https://mediaserver.abnvideos.com/streams/abnchina.m3u8
 https://mediaserver.abnvideos.com/streams/abntvindia.m3u8
 #EXTINF:-1 tvg-id="ABNUrdu.us" tvg-name="ABN Urdu" tvg-logo="https://i.imgur.com/Y9ScPIl.png" tvg-country="US" tvg-language="urd" group-title="Amériques",ABN Urdu (540p)
 https://mediaserver.abnvideos.com/streams/abnurdu.m3u8
-#EXTINF:-1 tvg-id="ADATV.cl" tvg-name="ADA TV" tvg-logo="https://cdn.m3u.cl/logo/1638_ADA_TV.png" tvg-country="CL" tvg-language="spa" group-title="Amériques",ADA TV (720p)
-https://v4.tustreaming.cl/adatvchile/index.m3u8
+#EXTINF:-1 tvg-id="ADATV.cl" tvg-name="ADA TV" tvg-logo="https://cdn.m3u.cl/logo/1638_ADA_TV.png" tvg-country="CL" tvg-language="spa" group-title="Amériques",ADA TV (1080p)
+https://live-evg10.tv360.bitel.com.pe/bitel/alasdeaguilaSRT/playlist.m3u8
 #EXTINF:-1 tvg-id="AdoramTV.do" tvg-name="Adoram TV" tvg-logo="https://i.imgur.com/uU01KHz.png" tvg-country="DO" tvg-language="spa" group-title="Amériques",Adoram TV (1080p)
 https://183.giatvcdn.com/giatv/giatv-adoram/adoram/playlist.m3u8
 #EXTINF:-1 tvg-id="AgapeTV.sv" tvg-name="Agape TV" tvg-logo="https://i.imgur.com/DsGmrnc.png" tvg-country="SV" tvg-language="spa" group-title="Amériques",Agape TV (720p)
@@ -139,7 +139,7 @@ https://cdn3.wowza.com/5/OE5HREpIcEkySlNT/alhayat-live/ngrp:livestream_all/playl
 http://media.smc-host.com:1935/alhorreya.tv/alhorreya.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="AlMahdiTV.us" tvg-name="Al-Mahdi TV" tvg-logo="https://i.imgur.com/S1YM83i.png" tvg-country="US" tvg-language="fas" group-title="Amériques",Al-Mahdi TV (1080p)
 https://iptv.almahditv.com/almahditv/playlist.m3u8
-#EXTINF:-1 tvg-id="AlcanceTV.mx" tvg-name="Alcance TV" tvg-logo="https://i.imgur.com/5nYjRlb.png" tvg-country="MX" tvg-language="spa" group-title="Amériques",Alcance TV (820p)
+#EXTINF:-1 tvg-id="AlcanceTV.mx" tvg-name="Alcance TV" tvg-logo="https://i.imgur.com/5nYjRlb.png" tvg-country="MX" tvg-language="spa" group-title="Amériques",Alcance TV (720p)
 https://5bf8041cb3fed.streamlock.net/AlcanceTV/AlcanceTV/playlist.m3u8
 #EXTINF:-1 tvg-id="AlientoVision.us" tvg-name="Aliento Vision" tvg-logo="https://i.imgur.com/h5EWT2n.png" tvg-country="US" tvg-language="spa" group-title="Amériques",Aliento Vision (1080p)
 https://627bb251f23c7.streamlock.net:444/Alientoenvivo/Alientoenvivo/playlist.m3u8
@@ -208,11 +208,9 @@ https://stream.arcast.net:4443/canal21/ngrp:canal21_all/playlist.m3u8
 https://streaming.telered.com.ar/santa-maria/streaming/mystream.m3u8
 #EXTINF:-1 tvg-id="CanalTelefamilia.co" tvg-name="Canal Telefamilia" tvg-logo="https://i.imgur.com/D1s1Q3k.png" tvg-country="CO" tvg-language="spa" group-title="Amériques",Canal Telefamilia (360p)
 https://stmv2.voxtvhd.com.br/telefamilia/telefamilia/playlist.m3u8
-#EXTINF:-1 tvg-id="CanalTelesantiago.co" tvg-name="Canal Telesantiago" tvg-logo="https://i.imgur.com/DmkH5p8.jpg" tvg-country="CO" tvg-language="spa" group-title="Amériques",Canal Telesantiago (1080p)
-https://stream.canaltelesantiago.com:8000/play/TELESANTIAGO/index.m3u8
 #EXTINF:-1 tvg-id="CanalTVRadioMayaTGBA.gt" tvg-name="Canal TV Radio Maya TGBA" tvg-logo="https://i.imgur.com/kORStT1.png" tvg-country="GT" tvg-language="spa" group-title="Amériques",Canal TV Radio Maya TGBA (480p)
 https://s.emisoras.tv:8081/radiomaya/index.m3u8
-#EXTINF:-1 tvg-id="CandelitaTV.pr" tvg-name="Candelita TV" tvg-logo="https://i.imgur.com/34BvVDl.png" tvg-country="PR" tvg-language="spa" group-title="Amériques",Candelita TV (1080p)
+#EXTINF:-1 tvg-id="CandelitaTV.pr" tvg-name="Candelita TV" tvg-logo="https://i.imgur.com/34BvVDl.png" tvg-country="PR" tvg-language="spa" group-title="Amériques",Candelita TV (720p)
 https://6110f70ea8d0e.streamlock.net/1689/1689/playlist.m3u8
 #EXTINF:-1 tvg-id="CaribbeanGospelTV.jm" tvg-name="Caribbean Gospel TV" tvg-logo="https://i.imgur.com/lhgrqmA.png" tvg-country="JM" tvg-language="eng" group-title="Amériques",Caribbean Gospel TV
 https://25466019af9b7aed.servers.dvcloud.tv/hls/iptv_providers/fhvtgifbqbcjp0g19mdd76t18tpalu4k.m3u8
@@ -234,7 +232,7 @@ https://fastly.live.brightcove.com/6380396819112/us-east-1/734546207001/eyJhbGci
 https://livestream.mediacci.com/ccitv/index.m3u8
 #EXTINF:-1 tvg-id="CDMInternacional.pr" tvg-name="CDM Internacional" tvg-logo="https://i.imgur.com/N7IneVk.png" tvg-country="PR" tvg-language="spa;eng" group-title="Amériques",CDM Internacional (1080p)
 https://627bb251f23c7.streamlock.net:444/CDMInternacional/CDMInternacional/playlist.m3u8
-#EXTINF:-1 tvg-id="CholutecaTV.hn" tvg-name="Choluteca TV" tvg-logo="https://i.imgur.com/mpc4Isd.png" tvg-country="HN" tvg-language="spa" group-title="Amériques",Choluteca TV (1080p)
+#EXTINF:-1 tvg-id="CholutecaTV.hn" tvg-name="Choluteca TV" tvg-logo="https://i.imgur.com/mpc4Isd.png" tvg-country="HN" tvg-language="spa" group-title="Amériques",Choluteca TV (480p)
 https://s.emisoras.tv:8081/cholutecatv/index.m3u8
 #EXTINF:-1 tvg-id="ChristianYouthChannelCYC.us" tvg-name="Christian Youth Channel CYC" tvg-logo="https://i.imgur.com/61eV77C.png" tvg-country="US" tvg-language="eng" group-title="Amériques",Christian Youth Channel CYC (1080p)
 http://media3.smc-host.com:1935/cycnow.com/smil:cyc.smil/playlist.m3u8
@@ -244,7 +242,7 @@ https://streaming.servervideo.net:1936/cielotv/cielotv/playlist.m3u8
 https://cdn1.cmbcolombia.tv/bethesda/video.m3u8
 #EXTINF:-1 tvg-id="ConectadosconDios.gt" tvg-name="Conectados con Dios" tvg-logo="https://i.imgur.com/Drn8nql.png" tvg-country="GT" tvg-language="spa" group-title="Amériques",Conectados con Dios
 https://cdn.oktvus.com/ConectadoConDios/tracks-v2a1/mono.ts.m3u8
-#EXTINF:-1 tvg-id="ConexionPositivaTelevision.cr" tvg-name="Conexion Positiva Television" tvg-logo="https://i.ibb.co/HSSyRDs/conexion-positiva.png" tvg-country="CR" tvg-language="spa" group-title="Amériques",Conexion Positiva Television (1080p)
+#EXTINF:-1 tvg-id="ConexionPositivaTelevision.cr" tvg-name="Conexion Positiva Television" tvg-logo="https://i.ibb.co/HSSyRDs/conexion-positiva.png" tvg-country="CR" tvg-language="spa" group-title="Amériques",Conexion Positiva Television (720p)
 https://tvstream.conexionpositivaradio.com/memfs/69239c4d-4116-4f4f-b065-bf17e81b1411.m3u8
 #EXTINF:-1 tvg-id="CornerstoneTV.us" tvg-name="Cornerstone TV" tvg-logo="https://i.imgur.com/d6ADcR5.png" tvg-country="US" tvg-language="eng" group-title="Amériques",Cornerstone TV (720p)
 https://2-fss-1.themediacdn.com/pl_122/206280-3059514-1/playlist.m3u8
@@ -268,7 +266,7 @@ https://content.uplynk.com/channel/1992858a34c3423dbdad491d07ae6f75.m3u8
 https://live-mcl.cdn01.net/smarttv/64wj6m6d8/playlist.m3u8
 #EXTINF:-1 tvg-id="DespertarTV.br" tvg-name="Despertar TV" tvg-logo="https://res.cloudinary.com/dpkehkbpv/image/upload/v1721839192/logo/mixtv/despertar_tv_ieb2l3.png" tvg-country="BR" tvg-language="por" group-title="Amériques",Despertar TV (1080p)
 https://br.conectmy.com.br/DespertarTV/index.m3u8
-#EXTINF:-1 tvg-id="DiosTeVe.hn" tvg-name="Dios Te Ve" tvg-logo="https://i.imgur.com/7hNwUV2.png" tvg-country="HN" tvg-language="spa" group-title="Amériques",Dios Te Ve (480p)
+#EXTINF:-1 tvg-id="DiosTeVe.hn" tvg-name="Dios Te Ve" tvg-logo="https://i.imgur.com/7hNwUV2.png" tvg-country="HN" tvg-language="spa" group-title="Amériques",Dios Te Ve (1080p)
 https://s.emisoras.tv:8081/diostevetv/index.m3u8
 #EXTINF:-1 tvg-id="DiosTeVeKids.hn" tvg-name="Dios Te Ve Kids" tvg-logo="https://i.imgur.com/GnZicVH.png" tvg-country="HN" tvg-language="spa" group-title="Amériques",Dios Te Ve Kids (720p)
 https://s.emisoras.tv:8081/diostevekids/index.m3u8
@@ -285,7 +283,7 @@ https://linear-1066.frequency.stream/dist/stirr/1066/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="EmanuelTV.hn" tvg-name="Emanuel TV" tvg-logo="https://i.imgur.com/I9ChVMD.png" tvg-country="HN" tvg-language="spa" group-title="Amériques",Emanuel TV (1080p)
 https://live2.teve.pro/live/emanueltv/index.m3u8
 #EXTINF:-1 tvg-id="Enlace.cr" tvg-name="Enlace" tvg-logo="https://i.imgur.com/YwUVTmS.png" tvg-country="CR" tvg-language="spa;eng" group-title="Amériques",Enlace (1080p)
-http://181.78.106.127:5000/play/ca042/index.m3u8
+http://200.115.120.1:8000/play/ca114/index.m3u8
 #EXTINF:-1 tvg-id="ErfanHalghehTV.ca" tvg-name="Erfan Halgheh TV" tvg-logo="https://i.ibb.co/mGC5BMR/erfan-halgheh-tv-au.png" tvg-country="CA" tvg-language="fas" group-title="Amériques",Erfan Halgheh TV (720p)
 https://hls.erfanhalgheh.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="EscuchameRadioTV.ni" tvg-name="Escuchame Radio TV" tvg-logo="https://i.imgur.com/gt6UvG8.png" tvg-country="NI" tvg-language="spa" group-title="Amériques",Escuchame Radio TV (720p)
@@ -303,7 +301,7 @@ https://cdn3.wowza.com/1/QjRzVXJtVml5SUVx/WGJRSWxz/hls/live/playlist.m3u8
 #EXTINF:-1 tvg-id="EWTN.us" tvg-name="EWTN" tvg-logo="https://i.imgur.com/sua70RO.png" tvg-country="US" tvg-language="eng" group-title="Amériques",EWTN (720p)
 https://cdn3.wowza.com/1/T2NXeHF6UGlGbHY3/WFluRldQ/hls/live/playlist.m3u8
 #EXTINF:-1 tvg-id="EWTN.us" tvg-name="EWTN" tvg-logo="https://i.imgur.com/sua70RO.png" tvg-country="US" tvg-language="spa" group-title="Amériques",EWTN (720p)
-https://streaming.sattvgo.com.br/EWTN/playlist.m3u8
+https://cdn3.wowza.com/1/SmVrQmZCUXZhVDgz/b3J3MFJv/hls/live/playlist.m3u8
 #EXTINF:-1 tvg-id="EWTN.us" tvg-name="EWTN" tvg-logo="https://i.imgur.com/sua70RO.png" tvg-country="US" tvg-language="spa" group-title="Amériques",EWTN (720p)
 https://cdn3.wowza.com/1/TUI5dU5ucnUxdGFD/ZFlVeGRl/hls/live/playlist.m3u8
 #EXTINF:-1 tvg-id="ExtremaTV.cr" tvg-name="Extrema TV" tvg-logo="https://i.imgur.com/E9AuhOU.png" tvg-country="CR" tvg-language="spa" group-title="Amériques",Extrema TV (720p)
@@ -387,8 +385,8 @@ https://viewhn.com/jbn_live/enlace/playlist.m3u8
 https://rpn3.bozztv.com/jbstv-srt/srt-push/jbstv/playlist.m3u8
 #EXTINF:-1 tvg-id="JEMRTV.hn" tvg-name="JEMR TV" tvg-logo="https://i.imgur.com/CnR2m66.png" tvg-country="HN" tvg-language="spa;eng" group-title="Amériques",JEMR TV (1080p)
 https://tv.webmedialive.com/jmrtv/live/playlist.m3u8
-#EXTINF:-1 tvg-id="JewishLifeTelevision.us" tvg-name="Jewish Life Television" tvg-logo="https://yt3.googleusercontent.com/i6ETvgNzA8vvGCo-Ih6eo2XZUwz2VVMnstLyNZVXBlwa4uOeUIEl-3tzphB8phJaibe-FPQ5Fw=s512-c-k-c0x00ffffff-no-rj" tvg-country="US" tvg-language="eng" group-title="Amériques",Jewish Life Television (720p)
-https://a-cdn.klowdtv.com/live3/jltv_720p/playlist.m3u8
+#EXTINF:-1 tvg-id="JewishLifeTelevision.us" tvg-name="Jewish Life Television" tvg-logo="https://yt3.googleusercontent.com/i6ETvgNzA8vvGCo-Ih6eo2XZUwz2VVMnstLyNZVXBlwa4uOeUIEl-3tzphB8phJaibe-FPQ5Fw=s512-c-k-c0x00ffffff-no-rj" tvg-country="US" tvg-language="eng" group-title="Amériques",Jewish Life Television (1080p)
+https://jlt-jltv-stirr.otteravision.com/jlt/jltv/jltv.m3u8
 #EXTINF:-1 tvg-id="JFVTV.sv" tvg-name="JFV TV" tvg-logo="https://i.imgur.com/SrmI6nU.jpeg" tvg-country="SV" tvg-language="spa" group-title="Amériques",JFV TV (720p)
 https://2nbyj587d53k-hls-live.5centscdn.com/09/25b94ec89b2aa708c3c4ad0014b09845.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="JoelOsteenNetwork.us" tvg-name="Joel Osteen Network" tvg-logo="https://www.tablotv.com/wp-content/uploads/2025/05/Osteen_black.png" tvg-country="US" tvg-language="eng" group-title="Amériques",Joel Osteen Network (1080p)
@@ -409,20 +407,22 @@ https://2-fss-2.streamhoster.com/pl_138/200226-1359204-1/playlist.m3u8
 https://2-fss-1.streamhoster.com/pl_122/200226-1427780-1/playlist.m3u8
 #EXTINF:-1 tvg-id="KVTNDT251.us" tvg-name="KVTN-DT 25.1" tvg-logo="https://i.imgur.com/CjKQuEP.png" tvg-country="US" tvg-language="eng" group-title="Amériques",KVTN-DT 25.1 (720p)
 https://jk3lzkn4lw79-hls-live.5centscdn.com/VTN2/bcaafe9ad8d42834b08e762ac58596b8.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="LaVozdeJesusHD.do" tvg-name="La Voz de Jesus HD" tvg-logo="https://gia.tv/streams/pstream/208429.png" tvg-country="DO" tvg-language="eng;spa" group-title="Amériques",La Voz de Jesus HD (720p)
+#EXTINF:-1 tvg-id="LaVozdeJesusHD.do" tvg-name="La Voz de Jesus HD" tvg-logo="https://gia.tv/streams/pstream/208429.png" tvg-country="DO" tvg-language="eng;spa" group-title="Amériques",La Voz de Jesus HD (640p)
 https://183.giatvcdn.com/giatvplayout7/giatv-208429/playlist.m3u8
 #EXTINF:-1 tvg-id="LaVozdeMaria.do" tvg-name="La Voz de Maria" tvg-logo="https://i.imgur.com/Zv8CxZX.png" tvg-country="DO" tvg-language="spa" group-title="Amériques",La Voz de Maria (720p)
 https://live.lavozdemaria.com:3436/live/lavozdemarialive.m3u8
 #EXTINF:-1 tvg-id="LGDTelevision.ve" tvg-name="LGD Television" tvg-logo="https://i.imgur.com/a9E0DTY.jpeg" tvg-country="VE" tvg-language="spa" group-title="Amériques",LGD Television (720p)
 https://streamtv.intervenhosting.net:3403/hybrid/play.m3u8
-#EXTINF:-1 tvg-id="LifevisionTV.us" tvg-name="LifevisionTV" tvg-country="US" tvg-language="eng" group-title="Amériques",LifevisionTV (240p)
+#EXTINF:-1 tvg-id="LifevisionTV.us" tvg-name="LifevisionTV" tvg-country="US" tvg-language="eng" group-title="Amériques",LifevisionTV (480p)
 https://tgn.bozztv.com/lifevision/lifevision/index.m3u8
 #EXTINF:-1 tvg-id="LLBNHisWord.us" tvg-name="LLBN His Word" tvg-logo="https://i.imgur.com/GbyHlS2.png" tvg-country="US" tvg-language="eng" group-title="Amériques",LLBN His Word (720p)
 https://brightstar-hisword-pull-secure.akamaized.net/brightstarhisword/stream.m3u8
 #EXTINF:-1 tvg-id="LogosTV.us" tvg-name="Logos TV" tvg-logo="https://i.imgur.com/h8DioXU.png" tvg-country="US" tvg-language="ara" group-title="Amériques",Logos TV (1080p)
-https://5a8308add0b31.streamlock.net/logoschannel.com/logostv.smil/playlist.m3u8
+https://597f64b67707a.streamlock.net/logoschannel.com/logostv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="LogosTVEnglish.us" tvg-name="Logos TV English" tvg-logo="https://i.imgur.com/LDfEK81.png" tvg-country="US" tvg-language="eng" group-title="Amériques",Logos TV English (1080p)
 https://5aafcc5de91f1.streamlock.net/logoschannel.com/logoseng/playlist.m3u8
+#EXTINF:-1 tvg-id="LuzDivinaTV.do" tvg-name="Luz Divina TV" tvg-logo="https://imgur.com/BHZw3PK.jpeg" tvg-country="DO" tvg-language="spa" group-title="Amériques",Luz Divina TV (1080p)
+https://streamtv.wnetwork.app/luzdivinatv.m3u8
 #EXTINF:-1 tvg-id="LuzNacienteTV.cr" tvg-name="Luz Naciente TV" tvg-logo="https://i.imgur.com/GC2lubh.png" tvg-country="CR" tvg-language="spa" group-title="Amériques",Luz Naciente TV
 https://streeming.protoscr.com:3858/live/streeminglive.m3u8
 #EXTINF:-1 tvg-id="MaEzerSemayTV.us" tvg-name="MaEzer Semay TV" tvg-logo="https://i.imgur.com/RHG9L5h.png" tvg-country="US" tvg-language="amh" group-title="Amériques",MaEzer Semay TV (1080p)
@@ -473,7 +473,7 @@ https://hls.keshishhamid.live/hls/stream.m3u8
 https://s.emisoras.tv:8081/penielkids/index.m3u8
 #EXTINF:-1 tvg-id="PenielMusical.gt" tvg-name="Peniel Musical" tvg-logo="https://i.imgur.com/IFQbGEf.png" tvg-country="GT" tvg-language="spa" group-title="Amériques",Peniel Musical (480p)
 https://s.emisoras.tv:8081/penielmusical/index.m3u8
-#EXTINF:-1 tvg-id="PenielTVBibliaAbierta.gt" tvg-name="Peniel TV Biblia Abierta" tvg-logo="https://i.ibb.co/j3gGwYk/D64575438be2a3a54fdf64d4035ade48.png" tvg-country="GT" tvg-language="spa" group-title="Amériques",Peniel TV Biblia Abierta (720p)
+#EXTINF:-1 tvg-id="PenielTVBibliaAbierta.gt" tvg-name="Peniel TV Biblia Abierta" tvg-logo="https://i.ibb.co/j3gGwYk/D64575438be2a3a54fdf64d4035ade48.png" tvg-country="GT" tvg-language="spa" group-title="Amériques",Peniel TV Biblia Abierta (480p)
 https://s.emisoras.tv:8081/penielbibliaabierta/index.m3u8
 #EXTINF:-1 tvg-id="PlenitudeTV.br" tvg-name="Plenitude TV" tvg-country="BR" tvg-language="por" group-title="Amériques",Plenitude TV (1080p)
 https://strv.painelvox.top/plenitude/plenitude/playlist.m3u8
@@ -605,7 +605,7 @@ https://hdbox.chunklistv.com/live?stream=3abn-nicaragua
 http://170.83.16.50/TV_APARECIDA/index.m3u8
 #EXTINF:-1 tvg-id="TVCRET.sv" tvg-name="TV CRET" tvg-logo="https://i.imgur.com/ChonoKb.png" tvg-country="SV" tvg-language="spa" group-title="Amériques",TV CRET (1080p)
 https://radiocret.net:8082/hls/tvcret.m3u8
-#EXTINF:-1 tvg-id="TVEstrella.hn" tvg-name="TV Estrella" tvg-logo="https://i.imgur.com/QqSR7l7.png" tvg-country="HN" tvg-language="spa" group-title="Amériques",TV Estrella (288p)
+#EXTINF:-1 tvg-id="TVEstrella.hn" tvg-name="TV Estrella" tvg-logo="https://i.imgur.com/QqSR7l7.png" tvg-country="HN" tvg-language="spa" group-title="Amériques",TV Estrella (720p)
 https://s.emisoras.tv:8081/tve/index.m3u8
 #EXTINF:-1 tvg-id="TVEvangelizar.br" tvg-name="TV Evangelizar" tvg-logo="https://i.imgur.com/IrYR7Kp.png" tvg-country="BR" tvg-language="por" group-title="Amériques",TV Evangelizar (720p)
 http://170.83.16.50/TV_EVANGELIZAR/index.m3u8
@@ -615,12 +615,14 @@ https://streamer1.streamhost.org/salive/GMItvfh/playlist.m3u8
 https://serversv.com:8080/hls/tvgetsemani.m3u8
 #EXTINF:-1 tvg-id="TVIpiales.co" tvg-name="TV Ipiales" tvg-logo="https://i.imgur.com/ONkLzdn.jpg" tvg-country="CO" tvg-language="spa" group-title="Amériques",TV Ipiales (720p)
 https://server.asilivehd.com/live/tvipiale.m3u8
-#EXTINF:-1 tvg-id="TVLeondeJuda.sv" tvg-name="TV Leon de Juda" tvg-logo="https://i.imgur.com/ZUCppwi.png" tvg-country="SV" tvg-language="spa" group-title="Amériques",TV Leon de Juda (720p)
+#EXTINF:-1 tvg-id="TVLeondeJuda.sv" tvg-name="TV Leon de Juda" tvg-logo="https://i.imgur.com/ZUCppwi.png" tvg-country="SV" tvg-language="spa" group-title="Amériques",TV Leon de Juda (360p)
 https://6110f70ea8d0e.streamlock.net/1838/1838/playlist.m3u8
 #EXTINF:-1 tvg-id="TVLuz.do" tvg-name="TV Luz" tvg-logo="https://i.imgur.com/FZUQ2WP.png" tvg-country="DO" tvg-language="spa" group-title="Amériques",TV Luz (480p)
 https://host.streamingnation.live/p/3780/live/tvluzlive.m3u8
 #EXTINF:-1 tvg-id="TVMaanaim.br" tvg-name="TV Maanaim" tvg-logo="https://i.imgur.com/PZhdHvf.png" tvg-country="BR" tvg-language="por" group-title="Amériques",TV Maanaim (1080p)
 https://cpbr.appflux.com.br:2000/hls/maranatalive1/maranatalive1.m3u8
+#EXTINF:-1 tvg-id="TVManaArgentina.ar" tvg-name="TV Mana Argentina" tvg-logo="https://i.imgur.com/jars0mP.png" tvg-country="AR" tvg-language="spa" group-title="Amériques",TV Mana Argentina (1080p)
+https://w2.manasat.com/tvmana-ar/smil:tvmana-ar.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="TVPadreCicero.br" tvg-name="TV Padre Cicero" tvg-logo="https://i.imgur.com/Y7b29VG.png" tvg-country="BR" tvg-language="por" group-title="Amériques",TV Padre Cicero (720p)
 https://video01.logicahost.com.br/tvpadrecicero/tvpadrecicero/playlist.m3u8
 #EXTINF:-1 tvg-id="TVPaiEterno.br" tvg-name="TV Pai Eterno" tvg-logo="https://i.imgur.com/iuoXchN.png" tvg-country="BR" tvg-language="por;eng" group-title="Amériques",TV Pai Eterno (720p)
@@ -643,7 +645,7 @@ https://restreamer.multicable.hn/memfs/2846d90c-9817-4032-bf07-c1f8f4e54c4f.m3u8
 #EXTINF:-1 tvg-id="UncionTV.us" tvg-name="Uncion TV" tvg-logo="https://i.imgur.com/quWwELa.png" tvg-country="US" tvg-language="spa" group-title="Amériques",Uncion TV (1080p)
 https://edge.enhdtv.com/unciontv/index.m3u8
 #EXTINF:-1 tvg-id="UnifeTV.ar" tvg-name="Unife TV" tvg-logo="https://i.imgur.com/TLM592m.png" tvg-country="AR" tvg-language="spa" group-title="Amériques",Unife TV (720p)
-https://cdn.mycloudstream.io/hls/live/broadcast/xundwjvp/index.m3u8
+https://cdn.mycloudstream.io/hls/live/broadcast/pgv5kerk/index.m3u8
 #EXTINF:-1 tvg-id="VelayatTVNetwork.us" tvg-name="Velayat TV Network" tvg-logo="https://i.imgur.com/bRQSzhs.png" tvg-country="US" tvg-language="fas" group-title="Amériques",Velayat TV Network (480p)
 https://nl.livekadeh.com/hls2/velayattv.m3u8
 #EXTINF:-1 tvg-id="VidaMejorTV.us" tvg-name="Vida Mejor TV" tvg-logo="https://i.imgur.com/1hJ16i0.png" tvg-country="US" tvg-language="spa" group-title="Amériques",Vida Mejor TV (480p)
@@ -664,9 +666,8 @@ https://mumt01.tangotv.in/O5aw8Zn3AADINATHTV/index.m3u8
 https://mumt04.tangotv.in/m18aqlK4AASEERVATHAMTV/index.m3u8
 #EXTINF:-1 tvg-id="Aastha.in" tvg-name="Aastha" tvg-logo="https://dtil.tmsimg.com/assets/s158133_ld_h9_ab.png?lock=720x540" tvg-country="IN" tvg-language="hin" group-title="Asie",Aastha (1080p)
 https://mumbai-edge.smartplaytv.in/Aastha/index.m3u8
-#EXTINF:-1 tvg-id="Aastha.in" tvg-name="Aastha" tvg-logo="https://dtil.tmsimg.com/assets/s158133_ld_h9_ab.png?lock=720x540" tvg-country="IN" tvg-language="hin" group-title="Asie" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36",Aastha (576p)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-https://fta.ektv.in/live/338/master.m3u8
+#EXTINF:-1 tvg-id="Aastha.in" tvg-name="Aastha" tvg-logo="https://dtil.tmsimg.com/assets/s158133_ld_h9_ab.png?lock=720x540" tvg-country="IN" tvg-language="hin" group-title="Asie",Aastha (576p)
+https://cdn.pishow.tv/ott/live/1454/master.m3u8
 #EXTINF:-1 tvg-id="Aastha.in" tvg-name="Aastha" tvg-logo="https://dtil.tmsimg.com/assets/s158133_ld_h9_ab.png?lock=720x540" tvg-country="IN" tvg-language="hin" group-title="Asie",Aastha (396p)
 https://aasthaott.akamaized.net/110923/smil:aasthauk.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="AasthaBhajan.in" tvg-name="Aastha Bhajan" tvg-logo="https://dtil.tmsimg.com/assets/s142514_ld_h15_aa.png?lock=720x540" tvg-country="IN" tvg-language="hin" group-title="Asie" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36",Aastha Bhajan (576p)
@@ -676,14 +677,14 @@ https://fta.ektv.in/live/339/master.m3u8
 https://mumt04.tangotv.in/m18aqlK4AASTHAGUJARATI/index.m3u8
 #EXTINF:-1 tvg-id="AasthaInternational.in" tvg-name="Aastha International" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/8/86/Aastha_international.png/960px-Aastha_international.png" tvg-country="IN" tvg-language="hin" group-title="Asie",Aastha International (396p)
 https://aasthaott.akamaized.net/110923/smil:aasthausa.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="AasthaKannada.in" tvg-name="Aastha Kannada" tvg-logo="https://dtil.tmsimg.com/assets/s158134_ld_h15_aa.png?lock=720x540" tvg-country="IN" tvg-language="kan" group-title="Asie",Aastha Kannada (504p)
-https://d2lk5u59tns74c.cloudfront.net/out/v1/6938ef4f35324389bf08c16b7e8cd1f7/index.m3u8
+#EXTINF:-1 tvg-id="AasthaKannada.in" tvg-name="Aastha Kannada" tvg-logo="https://dtil.tmsimg.com/assets/s158134_ld_h15_aa.png?lock=720x540" tvg-country="IN" tvg-language="kan" group-title="Asie",Aastha Kannada (576p)
+https://cdn.pishow.tv/ott/live/234/master.m3u8
 #EXTINF:-1 tvg-id="AasthaPrime1.in" tvg-name="Aastha Prime 1" tvg-logo="https://i.imgur.com/LyWSMJS.png" tvg-country="IN" tvg-language="hin" group-title="Asie",Aastha Prime 1 (720p)
 https://aasthaott.akamaized.net/110923/smil:aasthaprime1.smil/master.m3u8
 #EXTINF:-1 tvg-id="AasthaTamil.in" tvg-name="Aastha Tamil" tvg-logo="https://i.imgur.com/YQK9ewf.png" tvg-country="IN" tvg-language="tam" group-title="Asie",Aastha Tamil (396p)
 https://aasthaott.akamaized.net/110923/smil:aasthatamil.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="AasthaTelugu.in" tvg-name="Aastha Telugu" tvg-logo="https://dtil.tmsimg.com/assets/s158136_ld_h15_aa.png?lock=720x540" tvg-country="IN" tvg-language="tel" group-title="Asie",Aastha Telugu (504p)
-https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/a3e6a5fec4354ec4ae0ca5ed539ff641/index.m3u8
+#EXTINF:-1 tvg-id="AasthaTelugu.in" tvg-name="Aastha Telugu" tvg-logo="https://dtil.tmsimg.com/assets/s158136_ld_h15_aa.png?lock=720x540" tvg-country="IN" tvg-language="tel" group-title="Asie",Aastha Telugu (576p)
+https://cdn.pishow.tv/ott/live/262/master.m3u8
 #EXTINF:-1 tvg-id="AdhyatmTV.in" tvg-name="Adhyatm TV" tvg-logo="https://i.imgur.com/AMwiE2n.png" tvg-country="IN" tvg-language="hin" group-title="Asie",Adhyatm TV (720p)
 https://mumbai-edge.smartplaytv.in/AdhyatmTV/index.m3u8
 #EXTINF:-1 tvg-id="AhsanTV.id" tvg-name="Ahsan TV" tvg-logo="https://i.imgur.com/dZdUbYd.png" tvg-country="ID" tvg-language="ind" group-title="Asie",Ahsan TV (720p)
@@ -693,7 +694,7 @@ http://202.150.161.117:8000/play/AlBahjahTV
 #EXTINF:-1 tvg-id="AlWafaTarim.id" tvg-name="Al Wafa Tarim" tvg-logo="https://i.ibb.co/3yfMjmf/logo-3.png" tvg-country="ID" tvg-language="ind;msa" group-title="Asie",Al Wafa Tarim (720p)
 https://ammedia.siar.us/ammedia/live/playlist.m3u8
 #EXTINF:-1 tvg-id="AmritGurbani.in" tvg-name="Amrit Gurbani" tvg-logo="https://papaji.freetvindia.com/media/Amritgurbani.png" tvg-country="IN" tvg-language="pan" group-title="Asie",Amrit Gurbani (720p)
-https://samitaorigin.tangotv.in/AMRITGURBANI/SAMITAORIGIN/index.m3u8
+https://mumt04.tangotv.in/m18aqlK4AMRITGURBANI/index.m3u8
 #EXTINF:-1 tvg-id="AnandTV.in" tvg-name="Anand TV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Anand_TV.png" tvg-country="IN" tvg-language="hin" group-title="Asie",Anand TV (1080p)
 https://live.legitpro.co.in/anandtv/index.m3u8
 #EXTINF:-1 tvg-id="AndoTV.cn" tvg-name="Ando TV" tvg-logo="https://i.imgur.com/EpTsFVu.png" tvg-country="CN" tvg-language="zho" group-title="Asie",Ando TV (1080p)
@@ -745,7 +746,7 @@ https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/playlist.m3u8
 #EXTINF:-1 tvg-id="BhagyamTV.in" tvg-name="Bhagyam TV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/aanadhamtvtamil.png" tvg-country="IN" tvg-language="tam" group-title="Asie",Bhagyam TV (1080p)
 https://ott.bhagyam.net/hls/bhagyamweb/index-1409148900-now.m3u8
 #EXTINF:-1 tvg-id="BhakthiTV.in" tvg-name="Bhakthi TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/6/61/Bhakthi_TV_logo.jpg" tvg-country="IN" tvg-language="tel" group-title="Asie",Bhakthi TV (576p)
-https://cdn.pishow.tv/ott/live/397/master.m3u8
+https://mumbai-edge.smartplaytv.in/BhakthiTv/index.m3u8
 #EXTINF:-1 tvg-id="BhaktiDhara.in" tvg-name="Bhakti Dhara" tvg-logo="https://papaji.freetvindia.com/media/channels/Bhakti_dhara1.png" tvg-country="IN" tvg-language="hin" group-title="Asie",Bhakti Dhara (1080p)
 https://newsliveindia.com:4433/bhaktidhara/index.m3u8
 #EXTINF:-1 tvg-id="BhaktiPlay.in" tvg-name="Bhakti Play" tvg-logo="https://bhaktiplay.com/images/icons/logo.png" tvg-country="IN" tvg-language="hin" group-title="Asie",Bhakti Play (1080p)
@@ -777,7 +778,7 @@ https://mumbai-edge.smartplaytv.in/CVROM/index.m3u8
 https://pull.daaiplus.com/live-DAAIPLUS/live-DAAIPLUS_HD.m3u8
 #EXTINF:-1 tvg-id="Darshan24.in" tvg-name="Darshan 24" tvg-logo="https://i.imgur.com/fxeTxkk.png" tvg-country="IN" tvg-language="hin" group-title="Asie",Darshan 24 (720p)
 https://mumt05.tangotv.in/87NeALx2DARSHAN24/index.m3u8
-#EXTINF:-1 tvg-id="DharmSandesh.in" tvg-name="Dharm Sandesh" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Arihant_TV.png" tvg-country="IN" tvg-language="hin" group-title="Asie",Dharm Sandesh (576p)
+#EXTINF:-1 tvg-id="DharmSandesh.in" tvg-name="Dharm Sandesh" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Arihant_TV.png" tvg-country="IN" tvg-language="hin" group-title="Asie",Dharm Sandesh (720p)
 https://samitaorigin.tangotv.in/DHARMSANDESH/SAMITAORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="DheeranTV.in" tvg-name="Dheeran TV" tvg-logo="https://i.imgur.com/jSedjXf.png" tvg-country="IN" tvg-language="hin" group-title="Asie",Dheeran TV (576p)
 https://live.we2live.in/dheerantv/dheerantv/playlist.m3u8
@@ -846,8 +847,8 @@ https://samitaorigin.tangotv.in/GRACETV/SAMITAORIGIN/index.m3u8
 https://d1y1fq5zo7b6pt.cloudfront.net/v1/master/071c0467fcd02420cdf0d8a1ca3524b96c27a151/hkmusic/HKTV/HKMusic/playlist.m3u8
 #EXTINF:-1 tvg-id="HareKrsnaPravachan.in" tvg-name="Hare Krsna Pravachan" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Hare_Krsna_Pravachan.png" tvg-country="IN" tvg-language="hin" group-title="Asie",Hare Krsna Pravachan (1080p)
 https://dcn72a38509t.cloudfront.net/v1/master/071c0467fcd02420cdf0d8a1ca3524b96c27a151/hkpravachan/HKTV/HKPravachan/playlist.m3u8
-#EXTINF:-1 tvg-id="HareKrsnaTV.in" tvg-name="Hare Krsna TV" tvg-logo="https://dtil.tmsimg.com/assets/s143102_ld_h15_aa.png?lock=720x540" tvg-country="IN" tvg-language="hin" group-title="Asie",Hare Krsna TV (1080p)
-https://zenga.hk.harekrsnatv.com/harekrsna/tv/playlist.m3u8
+#EXTINF:-1 tvg-id="HareKrsnaTV.in" tvg-name="Hare Krsna TV" tvg-logo="https://dtil.tmsimg.com/assets/s143102_ld_h15_aa.png?lock=720x540" tvg-country="IN" tvg-language="hin" group-title="Asie",Hare Krsna TV (720p)
+https://mumt05.tangotv.in/87NeALx2HAREKRSNA/index.m3u8
 #EXTINF:-1 tvg-id="HarvestTV.in" tvg-name="Harvest TV" tvg-logo="https://i.imgur.com/Aoq6mpT.png" tvg-country="IN" tvg-language="mal" group-title="Asie",Harvest TV (720p)
 https://samitaorigin.tangotv.in/HARVESTTV24X7/SAMITAORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="HarvestTVKeralam.in" tvg-name="Harvest TV Keralam" tvg-logo="https://i.imgur.com/1DyPuIt.png" tvg-country="IN" tvg-language="mal" group-title="Asie",Harvest TV Keralam (720p)
@@ -909,16 +910,16 @@ https://streaming.madanichannel.tv/static/streaming-playlists/hls/b9790f10-cb0d-
 https://stream.asianastream.com/madani/madanitv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="MadhaTV.in" tvg-name="Madha TV" tvg-logo="https://dtil.tmsimg.com/assets/s143287_ld_h15_aa.png?lock=720x540" tvg-country="IN" tvg-language="tam" group-title="Asie",Madha TV (576p)
 https://cdn.pishow.tv/ott/live/1265/master.m3u8
-#EXTINF:-1 tvg-id="MahaaBhakti.in" tvg-name="Mahaa Bhakti" tvg-logo="https://yt3.googleusercontent.com/OWECRvCVJh-dXU2MTRZhMRIDvFvcWan0YMoWWfXsM5_WEHobQy2QoHQbGr7AZUXzMOByTMAXbg=s900-c-k-c0x00ffffff-no-rj" tvg-country="IN" tvg-language="tel" group-title="Asie",Mahaa Bhakti (720p)
-https://mumt01.tangotv.in/O5aw8Zn3MAHABHAKTI/index.m3u8
+#EXTINF:-1 tvg-id="MahaaBhakti.in" tvg-name="Mahaa Bhakti" tvg-logo="https://yt3.googleusercontent.com/OWECRvCVJh-dXU2MTRZhMRIDvFvcWan0YMoWWfXsM5_WEHobQy2QoHQbGr7AZUXzMOByTMAXbg=s900-c-k-c0x00ffffff-no-rj" tvg-country="IN" tvg-language="tel" group-title="Asie",Mahaa Bhakti (1080p)
+https://mumbai-edge.smartplaytv.in/MahaBhakthi/index.m3u8
 #EXTINF:-1 tvg-id="MahimaiTV.in" tvg-name="Mahimai TV" tvg-logo="https://mahimaitv.com/images/mahimaitamil.png" tvg-country="IN" tvg-language="tam" group-title="Asie",Mahimai TV (1080p)
 https://ktismaservers.in:3161/live/mahimaitvlive.m3u8
 #EXTINF:-1 tvg-id="MahotsavTV.in" tvg-name="Mahotsav TV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Mahotsav_TV.png" tvg-country="IN" tvg-language="hin" group-title="Asie",Mahotsav TV (1080p)
 https://livetv.mahotsavtv.com/mahotsavtv/playout/index.m3u8
 #EXTINF:-1 tvg-id="MangalmayTV.in" tvg-name="Mangalmay TV" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/tv/150/150/bnw/mangalmay-tv-black.png" tvg-country="IN" tvg-language="hin" group-title="Asie",Mangalmay TV (396p)
 https://yupplivegcpusa.yuppcdn.net/100823/mangalmay_1800/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
-#EXTINF:-1 tvg-id="MercyTV.in" tvg-name="Mercy TV" tvg-logo="https://i.imgur.com/klNH4tV.png" tvg-country="IN" tvg-language="hin" group-title="Asie",Mercy TV (720p)
-https://samitaorigin.tangotv.in/MERCYTV/SAMITAORIGIN/index.m3u8
+#EXTINF:-1 tvg-id="MercyTV.in" tvg-name="Mercy TV" tvg-logo="https://i.imgur.com/klNH4tV.png" tvg-country="IN" tvg-language="hin" group-title="Asie",Mercy TV (1080p)
+https://mumbai-edge.smartplaytv.in/MercyTV/index.m3u8
 #EXTINF:-1 tvg-id="MHOneShraddha.in" tvg-name="MH One Shraddha" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG002NFEZK.png?lock=720x540" tvg-country="IN" tvg-language="hin" group-title="Asie",MH One Shraddha (720p)
 https://mumt01.tangotv.in/O5aw8Zn3MHONESHRADDHA/index.m3u8
 #EXTINF:-1 tvg-id="MQTV.id" tvg-name="MQTV" tvg-logo="https://i.imgur.com/d8dQo6E.png" tvg-country="ID" tvg-language="ind" group-title="Asie",MQTV (720p)
@@ -973,7 +974,7 @@ https://ktismaservers.in:3902/live/salvationtvlive.m3u8
 #EXTINF:-1 tvg-id="SangkemTV.kh" tvg-name="Sangkem TV" tvg-logo="https://i.imgur.com/728fAcC.png" tvg-country="KH" tvg-language="khm" group-title="Asie",Sangkem TV (1080p)
 https://live.sangkemtv.com/memfs/sangkem.m3u8
 #EXTINF:-1 tvg-id="SankaraTV.in" tvg-name="Sankara TV" tvg-logo="https://i.imgur.com/2z0bDRD.png" tvg-country="IN" tvg-language="kan;tam" group-title="Asie",Sankara TV (720p)
-https://mumbai-edge.smartplaytv.in/SriSankara/index.m3u8
+https://mumt05.tangotv.in/87NeALx2SRISANKARA/index.m3u8
 #EXTINF:-1 tvg-id="SanskarTV.in" tvg-name="Sanskar TV" tvg-logo="https://dtil.tmsimg.com/assets/s143713_ld_h15_aa.png?lock=720x540" tvg-country="IN" tvg-language="hin" group-title="Asie",Sanskar TV (1080p)
 https://d2lk5u59tns74c.cloudfront.net/out/v1/bc57af15b4df4200af5fa4c1d6ab0a72/index.m3u8
 #EXTINF:-1 tvg-id="SanskarUK.in" tvg-name="Sanskar UK" tvg-logo="https://i.imgur.com/AU5vSPF.png" tvg-country="IN" tvg-language="hin" group-title="Asie",Sanskar UK (720p)
@@ -1000,8 +1001,8 @@ https://samitaorigin.tangotv.in/SINDHTV/SAMITAORIGIN/index.m3u8
 https://yuppnimresmum.akamaized.net/120723/smil:sivantempletv.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 #EXTINF:-1 tvg-id="SubhavaarthaTV.in" tvg-name="Subhavaartha TV" tvg-logo="https://dtil.tmsimg.com/assets/s143869_ld_h15_aa.png?lock=720x540" tvg-country="IN" tvg-language="tel" group-title="Asie",Subhavaartha TV (720p)
 https://mumt05.tangotv.in/87NeALx2SUBHAVAARTHATV/index.m3u8
-#EXTINF:-1 tvg-id="SVBC.in" tvg-name="SVBC" tvg-logo="https://dtil.tmsimg.com/assets/s143889_ld_h9_ab.png?lock=720x540" tvg-country="IN" tvg-language="tel" group-title="Asie",SVBC (1080p)
-https://mumbai-edge.smartplaytv.in/SVBC/index.m3u8
+#EXTINF:-1 tvg-id="SVBC.in" tvg-name="SVBC" tvg-logo="https://dtil.tmsimg.com/assets/s143889_ld_h9_ab.png?lock=720x540" tvg-country="IN" tvg-language="tel" group-title="Asie",SVBC (720p)
+https://mumt04.tangotv.in/m18aqlK4SVBCTELUGU/index.m3u8
 #EXTINF:-1 tvg-id="SVBC2.in" tvg-name="SVBC 2" tvg-logo="https://dtil.tmsimg.com/assets/s143890_ld_h9_aa.png?lock=720x540" tvg-country="IN" tvg-language="tam" group-title="Asie",SVBC 2 (1080p)
 https://player.mslivestream.net/tamil/ac206e74d75b285755ee4924df87d951.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="SVBC3.in" tvg-name="SVBC 3" tvg-logo="https://i.imgur.com/Ae2PMTu.png" tvg-country="IN" tvg-language="kan" group-title="Asie",SVBC 3 (720p)
@@ -1052,8 +1053,6 @@ https://live.apostoltv.hu/live/playlist.m3u8
 https://nlb2-live.emitstream.com/hls/5i3pxfuz4az356yu22ij/master.m3u8
 #EXTINF:-1 tvg-id="CetelmonTV.es" tvg-name="Cetelmon TV" tvg-logo="https://i.imgur.com/GGn7itj.png" tvg-country="ES" tvg-language="spa" group-title="Europe",Cetelmon TV (404p)
 http://player.cetelmon.tv/protecteddfd43c2f3a8b41f3f28582bf8993aca6/992_high.m3u8
-#EXTINF:-1 tvg-id="CityEdenTV.ru" tvg-name="City Eden TV" tvg-logo="https://i.imgur.com/X9kACKi.png" tvg-country="RU" tvg-language="rus" group-title="Europe",City Eden TV
-https://cityeden.catcast.tv/content/34246/index.m3u8
 #EXTINF:-1 tvg-id="CredoTV.ro" tvg-name="Credo TV" tvg-logo="https://i.imgur.com/RD4TgcM.png" tvg-country="RO" tvg-language="ron" group-title="Europe",Credo TV (720p)
 https://651c69fa2ff4e.streamlock.net/ctv/_definst_/livecredo/playlist.m3u8
 #EXTINF:-1 tvg-id="DieNeueZeitTV.ch" tvg-name="Die Neue Zeit TV" tvg-logo="https://i.imgur.com/K3lvrog.png" tvg-country="CH" tvg-language="deu" group-title="Europe",Die Neue Zeit TV (576p)
@@ -1070,8 +1069,8 @@ https://bibeltv03.iptv-playoutcenter.de/bibeltv03/bibeltv03.stream_all/playlist.
 https://stream.sstv.ge/live/sstv/playlist.m3u8
 #EXTINF:-1 tvg-id="EvandisGospelTV.fr" tvg-name="Evandis Gospel TV" tvg-logo="https://i.imgur.com/v8TiqhH.png" tvg-country="FR" tvg-language="fra" group-title="Europe",Evandis Gospel TV (1080p)
 https://evandis.streamakaci.tv/str_evandis_evandis/str_evandis_multi/playlist.m3u8
-#EXTINF:-1 tvg-id="EWTN.de" tvg-name="EWTN" tvg-logo="https://i.imgur.com/NXeygNk.png" tvg-country="DE" tvg-language="deu" group-title="Europe",EWTN
-https://dash3.antik.sk/live/test_ewtn_tizen/playlist.m3u8
+#EXTINF:-1 tvg-id="EWTN.de" tvg-name="EWTN" tvg-logo="https://i.imgur.com/NXeygNk.png" tvg-country="DE" tvg-language="deu" group-title="Europe",EWTN (1080p)
+https://cdn3.wowza.com/1/ZUkxSDBrZHlMbjVn/ZkhNRFNZ/hls/live/playlist.m3u8
 #EXTINF:-1 tvg-id="EWTNBonumTV.hu" tvg-name="EWTN/Bonum TV" tvg-logo="https://i.imgur.com/LdsRz2E.png" tvg-country="HU" tvg-language="hun" group-title="Europe",EWTN/Bonum TV
 https://dash2.antik.sk/live/ewtn_bonum/index.m3u8
 #EXTINF:-1 tvg-id="EWTNEspana.es" tvg-name="EWTN Espana" tvg-logo="https://i.imgur.com/KvpMbkd.png" tvg-country="ES" tvg-language="spa" group-title="Europe",EWTN Espana (1080p)
@@ -1095,7 +1094,7 @@ https://vod.tv7.fi/tv7-se/_definst_/smil:tv7-se.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="HopeChannelBulgaria.bg" tvg-name="Hope Channel Bulgaria" tvg-logo="https://i.imgur.com/bxzeEML.png" tvg-country="BG" tvg-language="bul" group-title="Europe",Hope Channel Bulgaria (1080p)
 https://hc1.hopetv.bg/live/hopetv_all.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="HopeChannelRussia.ru" tvg-name="Hope Channel Russia" tvg-logo="https://i.imgur.com/ah6VnFJ.png" tvg-country="RU" tvg-language="rus" group-title="Europe",Hope Channel Russia (720p)
-https://tvhope.cdnvideo.ru/tvhope-pull/tvhope_1/playlist.m3u8
+https://live-tvhope.cdnvideo.ru/tvhope-pull/tvhope_1/playlist.m3u8
 #EXTINF:-1 tvg-id="HopeChannelUkraine.ua" tvg-name="Hope Channel Ukraine" tvg-logo="https://i.imgur.com/mUx2P29.png" tvg-country="UA" tvg-language="ukr" group-title="Europe" http-user-agent="curl/8.16.0",Hope Channel Ukraine
 #EXTVLCOPT:http-user-agent=curl/8.16.0
 https://ext.cdn.nashnet.tv/228.0.0.172/index.m3u8
@@ -1105,8 +1104,6 @@ https://hls-mycdn08724960135.cdnvideo.ru/mycdn08724960135/stream1/playlist.m3u8
 https://ibc.massstream.net/IBC2/index.m3u8
 #EXTINF:-1 tvg-id="ImmaculataTV.ch" tvg-name="Immaculata TV" tvg-logo="https://i.imgur.com/8WsYVpt.png" tvg-country="CH" tvg-language="deu" group-title="Europe",Immaculata TV (720p)
 https://g5nl63z8lpq6-hls-live.5centscdn.com/tvistream/a5586d8ea3b7b021120a05c60dc59876.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="IqraBangla.uk" tvg-name="Iqra Bangla" tvg-logo="https://i.imgur.com/BZBZAeC.png" tvg-country="UK" tvg-language="ben" group-title="Europe",Iqra Bangla (576p)
-https://tvsen3.aynaott.com/EuEy5mBW/index.m3u8
 #EXTINF:-1 tvg-id="KTV.at" tvg-name="K-TV" tvg-logo="https://i.imgur.com/RYbR4Sf.png" tvg-country="AT" tvg-language="deu" group-title="Europe",K-TV (720p)
 https://d1pz8zear993v8.cloudfront.net/hlsme/kathtv.m3u8
 #EXTINF:-1 tvg-id="KalemehTV.uk" tvg-name="Kalemeh TV" tvg-logo="https://i.imgur.com/RsKKULI.png" tvg-country="UK" tvg-language="fas" group-title="Europe",Kalemeh TV
@@ -1155,11 +1152,11 @@ https://5f22d76e220e1.streamlock.net/medjugorjeitaliatv/medjugorjeitaliatv/playl
 https://content.uplynk.com/channel/9d35b73c264946d5945db6cdff26336e.m3u8
 #EXTINF:-1 tvg-id="MiracleTV.uk" tvg-name="Miracle TV" tvg-logo="https://i.imgur.com/pTn8Vc3.png" tvg-country="UK" tvg-language="eng" group-title="Europe",Miracle TV (480p)
 https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_030/Stream/playlist.m3u8
-#EXTINF:-1 tvg-id="MISATV.ro" tvg-name="MISA TV" tvg-logo="https://i.imgur.com/2RxQNm6.png" tvg-country="RO" tvg-language="ces" group-title="Europe",MISA TV (576p)
+#EXTINF:-1 tvg-id="MISATV.ro" tvg-name="MISA TV" tvg-logo="https://i.imgur.com/2RxQNm6.png" tvg-country="RO" tvg-language="ces" group-title="Europe",MISA TV (360p)
 https://vidl.youniverse.name:5050/MSTV/czech_360p/playlist.m3u8
 #EXTINF:-1 tvg-id="MISATV.ro" tvg-name="MISA TV" tvg-logo="https://i.imgur.com/2RxQNm6.png" tvg-country="RO" tvg-language="eng" group-title="Europe",MISA TV (576p)
 https://vidh.youniverse.name:5050/MSTV/english/chunklist_w1133422319.m3u8
-#EXTINF:-1 tvg-id="MISATV.ro" tvg-name="MISA TV" tvg-logo="https://i.imgur.com/2RxQNm6.png" tvg-country="RO" tvg-language="hun" group-title="Europe",MISA TV (576p)
+#EXTINF:-1 tvg-id="MISATV.ro" tvg-name="MISA TV" tvg-logo="https://i.imgur.com/2RxQNm6.png" tvg-country="RO" tvg-language="hun" group-title="Europe",MISA TV (360p)
 https://vidl.youniverse.name:5050/MSTV/hungarian_360p/playlist.m3u8
 #EXTINF:-1 tvg-id="MISATV.ro" tvg-name="MISA TV" tvg-logo="https://i.imgur.com/2RxQNm6.png" tvg-country="RO" tvg-language="ron" group-title="Europe",MISA TV (720p)
 https://vidl.misatv.ro:5050/MSTV/romanian_720p_baseline/playlist.m3u8
@@ -1185,8 +1182,6 @@ https://600f07e114306.streamlock.net/PadrePioTV/livestream/playlist.m3u8
 https://panjabtv.akamaized.net/panjabtv/panjabtvhlsout/playlist.m3u8
 #EXTINF:-1 tvg-id="ParolediVita.it" tvg-name="Parole di Vita" tvg-logo="https://i.imgur.com/vkFlXbR.png" tvg-country="IT" tvg-language="ita" group-title="Europe",Parole di Vita (1080p)
 https://stream.paroledivita.org/paroledivita.m3u8
-#EXTINF:-1 tvg-id="PaxTV.hu" tvg-name="Pax TV" tvg-logo="https://i.imgur.com/tXcy50t.png" tvg-country="HU" tvg-language="hun" group-title="Europe",Pax TV
-http://213.163.13.122:1559/udp/239.1.10.10:2000
 #EXTINF:-1 tvg-id="PlovdivOrthodoxTV.bg" tvg-name="Plovdiv Orthodox TV" tvg-country="BG" tvg-language="bul" group-title="Europe",Plovdiv Orthodox TV (1080p)
 http://78.130.149.196:1935/live/pptv.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="RTVPendimi.ch" tvg-name="RTV Pendimi" tvg-logo="https://i.ibb.co/tD48GMD/RTV-Pendimi.png" tvg-country="CH" tvg-language="sqi" group-title="Europe",RTV Pendimi (720p)
@@ -1284,13 +1279,13 @@ https://wayonecloud.b-cdn.net/waytv/waytv1/playlist.m3u8
 https://mediaserver.abnvideos.com/streams/abnsat.m3u8
 #EXTINF:-1 tvg-id="AlAimmaTV.iq" tvg-name="Al-Aimma TV" tvg-logo="https://alaimma.tv/alaimma-logo.png" tvg-country="IQ" tvg-language="ara" group-title="Moyen-Orient",Al-Aimma TV (1080p)
 https://alaimma.tv/live/index.m3u8
-#EXTINF:-1 tvg-id="AlImanTV.lb" tvg-name="Al-Iman TV" tvg-logo="https://i.imgur.com/4WKQppG.png" tvg-country="LB" tvg-language="ara" group-title="Moyen-Orient",Al-Iman TV (256p)
+#EXTINF:-1 tvg-id="AlImanTV.lb" tvg-name="Al-Iman TV" tvg-logo="https://i.imgur.com/4WKQppG.png" tvg-country="LB" tvg-language="ara" group-title="Moyen-Orient",Al-Iman TV (240p)
 https://svs.itworkscdn.net/alimanlive/imantv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="AlJawadainTV.iq" tvg-name="Al-Jawadain TV" tvg-logo="https://i.imgur.com/Eo3UYCK.png" tvg-country="IQ" tvg-language="ara" group-title="Moyen-Orient",Al-Jawadain TV (1080p)
 https://live.aljawadain.org/live/aljawadaintv/playlist.m3u8
 #EXTINF:-1 tvg-id="AlMaarefTV.qa" tvg-name="Al Maaref TV" tvg-logo="https://i.imgur.com/QFnztgo.png" tvg-country="QA" tvg-language="ara" group-title="Moyen-Orient",Al Maaref TV (1080p)
 https://bucharest.zeuscdn724.com/lb0/CH-AL-MA/index.m3u8
-#EXTINF:-1 tvg-id="AlQuranAlKareemTV.sa" tvg-name="Al Quran Al Kareem TV" tvg-logo="https://aloula.faulio.com/storage/mediagallery/da/6c/fullhd_7eaf7e165c4cad5b3a45eff65d2011e18be5d670.png" tvg-country="SA" tvg-language="ara" group-title="Moyen-Orient",Al Quran Al Kareem TV (1080p)
+#EXTINF:-1 tvg-id="AlQuranAlKareemTV.sa" tvg-name="Al Quran Al Kareem TV" tvg-logo="https://aloula.faulio.com/storage/mediagallery/da/6c/fullhd_7eaf7e165c4cad5b3a45eff65d2011e18be5d670.png" tvg-country="SA" tvg-language="ara" group-title="Moyen-Orient",Al Quran Al Kareem TV (720p)
 http://m.live.net.sa:1935/live/quran/playlist.m3u8
 #EXTINF:-1 tvg-id="AlSahatTV.ye" tvg-name="Al-Sahat TV" tvg-logo="https://i.imgur.com/UVndAta.png" tvg-country="YE" tvg-language="ara" group-title="Moyen-Orient",Al-Sahat TV (576p)
 https://assahat.b-cdn.net/Assahat/assahatobs/index.m3u8
