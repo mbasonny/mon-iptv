@@ -17,7 +17,7 @@ https://edge13.vedge.infomaniak.com/livecast/ik:rtb3-1/manifest.m3u8
 https://cfatunwadigital.streamguys1.com/brilatv/brilatv/playlist.m3u8
 #EXTINF:-1 tvg-id="RTNBDivertissement.bi" tvg-name="RTNB Divertissement" tvg-logo="https://i.imgur.com/vNCVLuO.png" tvg-country="BI" tvg-language="eng;fra;run" group-title="🇧🇮 Burundi",RTNB Divertissement (480p)
 https://tv2-stream.rtnb.bi/hls/master.m3u8
-#EXTINF:-1 tvg-id="RTNBTV.bi" tvg-name="RTNB TV" tvg-logo="https://i.imgur.com/xfR5P9F.png" tvg-country="BI" tvg-language="run;fra;swa" group-title="🇧🇮 Burundi",RTNB TV (480p)
+#EXTINF:-1 tvg-id="RTNBTV.bi" tvg-name="RTNB TV" tvg-logo="https://i.imgur.com/xfR5P9F.png" tvg-country="BI" tvg-language="run;fra;swa" group-title="🇧🇮 Burundi",RTNB TV
 https://tv1-stream.rtnb.bi/hls/master.m3u8
 #EXTINF:-1 tvg-id="BeninTVJunior.bj" tvg-name="Benin TV Junior" tvg-logo="https://i.imgur.com/bWxjtuJ.png" tvg-country="BJ" tvg-language="fra" group-title="🇧🇯 Bénin",Benin TV Junior (720p)
 https://strhls.streamakaci.tv/ortb/ortb2-multi/playlist.m3u8
@@ -83,7 +83,7 @@ https://cloud.odysee.live/content/fe06b3cdc9412e359368b2455b6ea5e93856e382/maste
 https://d1yl6bf4hrzbr0.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-5km3zs4zs9sp0/allo.m3u8
 #EXTINF:-1 tvg-id="BalafonTV.cm" tvg-name="Balafon TV" tvg-logo="https://i.imgur.com/EqOzhYw.png" tvg-country="CM" tvg-language="fra" group-title="🇨🇲 Cameroun",Balafon TV
 https://broadcasting-channels.com:9044/hls/test.m3u8
-#EXTINF:-1 tvg-id="CAM10TV.cm" tvg-name="CAM 10 TV" tvg-logo="https://i.imgur.com/xspb9uY.png" tvg-country="CM" tvg-language="fra" group-title="🇨🇲 Cameroun",CAM 10 TV (576p)
+#EXTINF:-1 tvg-id="CAM10TV.cm" tvg-name="CAM 10 TV" tvg-logo="https://i.imgur.com/xspb9uY.png" tvg-country="CM" tvg-language="fra" group-title="🇨🇲 Cameroun",CAM 10 TV (720p)
 https://stream.it-innov.com/cam10tv/index.m3u8
 #EXTINF:-1 tvg-id="CRTVNews.cm" tvg-name="CRTV News" tvg-logo="https://i.imgur.com/5CshVf9.png" tvg-country="CM" tvg-language="fra" group-title="🇨🇲 Cameroun",CRTV News (1080p)
 https://live1.acangroup.org:1929/publiclive/crtv_news/playlist.m3u8
@@ -287,7 +287,7 @@ https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-afrique_tm7tu45/playlist_d
 #EXTINF:-1 tvg-id="Medi1TVArabic.ma" tvg-name="Medi1TV Arabic" tvg-logo="https://i.imgur.com/3YsZPY6.jpeg" tvg-country="MA" tvg-language="ara" group-title="🇲🇦 Maroc",Medi1TV Arabic (1080p)
 https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-arabic_g90v4ec/playlist.m3u8
 #EXTINF:-1 tvg-id="Medi1TVMaghreb.ma" tvg-name="Medi1TV Maghreb" tvg-logo="https://i.imgur.com/F5OFQsp.jpeg" tvg-country="MA" tvg-language="ara;fra" group-title="🇲🇦 Maroc",Medi1TV Maghreb (1080p)
-https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-maghreb_jnbspmg/playlist.m3u8
+https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-maghreb_jnbspmg/playlist_dvr.m3u8
 #EXTINF:-1 tvg-id="StoryChannelTV.ma" tvg-name="StoryChannel TV" tvg-logo="https://i.imgur.com/ZBV6xph.png" tvg-country="MA" tvg-language="fra;eng;kab" group-title="🇲🇦 Maroc",StoryChannel TV (720p)
 https://136044159.r.cdnsun.net/storychannel.m3u8
 #EXTINF:-1 tvg-id="TamazightTV.ma" tvg-name="Tamazight TV" tvg-logo="https://freebox.cdn.scw.iliad.fr/552_56201db052.png" tvg-country="MA" tvg-language="ara;rif;shi" group-title="🇲🇦 Maroc",Tamazight TV (576p)
@@ -317,10 +317,6 @@ https://stream.tvm.co.mz/hls/tvm/playlist.m3u8
 https://stream.tvm.co.mz/hls/tvmi/playlist.m3u8
 #EXTINF:-1 tvg-id="TjilTV.na" tvg-name="Tjil TV" tvg-logo="https://i.imgur.com/iBbawJ0.png" tvg-country="NA" tvg-language="eng;afr" group-title="🇳🇦 Namibie",Tjil TV (720p)
 https://hls-1zdhtxpm-livepush.akamaized.net/live_cdn/nsM12Xw0C1xXdJ/em0Wx71z-ec6EWJb/rewind-3600.m3u8
-#EXTINF:-1 tvg-id="TalTV.ne" tvg-name="Tal TV" tvg-logo="https://i.imgur.com/KWMP0t1.png" tvg-country="NE" tvg-language="fra;hau;dje" group-title="🇳🇪 Niger",Tal TV (1080p)
-https://mediaserver1.castpin.com/hls/taltv/index.m3u8
-#EXTINF:-1 tvg-id="TeleSahel.ne" tvg-name="Tele Sahel" tvg-logo="https://i.imgur.com/vboq428.png" tvg-country="NE" tvg-language="fra;hau;dje" group-title="🇳🇪 Niger",Tele Sahel (1080p)
-https://mediaserver1.castpin.com/hls/telesahel/index.m3u8
 #EXTINF:-1 tvg-id="ACNN.ng" tvg-name="ACNN" tvg-logo="https://i.imgur.com/91JLpxr.png" tvg-country="NG" tvg-language="eng" group-title="🇳🇬 Nigéria",ACNN (720p)
 https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_014/Stream/playlist.m3u8
 #EXTINF:-1 tvg-id="AdvocateBroadcastingNetwork.ng" tvg-name="Advocate Broadcasting Network" tvg-logo="https://i.imgur.com/eZrhTam.png" tvg-country="NG" tvg-language="eng" group-title="🇳🇬 Nigéria",Advocate Broadcasting Network (480p)
@@ -363,7 +359,7 @@ https://cdn3.wowza.com/5/RGtVZkFxL3FOQkxX/LWU/ngrp:lwu.stream_all/playlist.m3u8
 https://cdnstack.internetmultimediaonline.org/lwsat/lwsat.stream/index.m3u8
 #EXTINF:-1 tvg-id="NewsCentral.ng" tvg-name="News Central" tvg-logo="https://i.imgur.com/qvCgI8N.png" tvg-country="NG" tvg-language="eng" group-title="🇳🇬 Nigéria",News Central (720p)
 https://wf.newscentral.ng:8443/hls/stream.m3u8
-#EXTINF:-1 tvg-id="Nigbati.ng" tvg-name="Nigbati" tvg-country="NG" tvg-language="eng" group-title="🇳🇬 Nigéria",Nigbati (720p)
+#EXTINF:-1 tvg-id="Nigbati.ng" tvg-name="Nigbati" tvg-country="NG" tvg-language="eng" group-title="🇳🇬 Nigéria",Nigbati (480p)
 https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_023/Stream/playlist.m3u8
 #EXTINF:-1 tvg-id="OSBCTV.ng" tvg-name="OSBC TV" tvg-logo="https://i.imgur.com/lj9WEq8.png" tvg-country="NG" tvg-language="eng" group-title="🇳🇬 Nigéria" http-referrer="https://odysee.com/",OSBC TV (1080p)
 #EXTVLCOPT:http-referrer=https://odysee.com/
@@ -389,7 +385,7 @@ https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_038/Stream/playlist.m3u
 #EXTINF:-1 tvg-id="TeleRegencyTV.ng" tvg-name="Tele Regency TV" tvg-logo="https://teleregency.tv/logo-white.png" tvg-country="NG" tvg-language="eng" group-title="🇳🇬 Nigéria",Tele Regency TV (576p)
 https://streams.playtv.com.ng/Tele-Regency_TRTV/index.m3u8
 #EXTINF:-1 tvg-id="TVC.ng" tvg-name="TVC" tvg-logo="https://i.imgur.com/ReV8R5S.png" tvg-country="NG" tvg-language="eng" group-title="🇳🇬 Nigéria",TVC (1080p)
-https://tvce.gridpapaservers.com/TVCSEPT/ngrp:myStream_all/playlist.m3u8
+http://212.5.144.156:8080/tvc/index.m3u8
 #EXTINF:-1 tvg-id="UTVAfrica.ng" tvg-name="UTV Africa" tvg-logo="https://www.utvafrica.com/images/utv-logo.png" tvg-country="NG" tvg-language="eng" group-title="🇳🇬 Nigéria",UTV Africa (720p)
 https://oqgdro3xd4rm-hls-live.5centscdn.com/tfmediacastlivestreamUTV/8f263182c36c7e5c56a986bf770091e3.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="WaffiTV.ng" tvg-name="Waffi TV" tvg-logo="https://i.imgur.com/3uEuzVH.jpeg" tvg-country="NG" tvg-language="eng" group-title="🇳🇬 Nigéria",Waffi TV (720p)
@@ -404,11 +400,11 @@ https://oqgdro3xd4rm-hls-live.5centscdn.com/tfmediacastlivestream24/60414fd886a8
 https://tv.btnrwanda.com:3973/live/btnv2live.m3u8
 #EXTINF:-1 tvg-id="IsangoTV.rw" tvg-name="Isango TV" tvg-logo="https://i.imgur.com/EfsHaMQ.png" tvg-country="RW" tvg-language="kin" group-title="🇷🇼 Rwanda",Isango TV (480p)
 http://80.241.215.175:1935/isangostar/isangostar/playlist.m3u8
-#EXTINF:-1 tvg-id="IsiboTV.rw" tvg-name="Isibo TV" tvg-logo="https://i.imgur.com/bXhEeTC.png" tvg-country="RW" tvg-language="kin" group-title="🇷🇼 Rwanda",Isibo TV (480p)
+#EXTINF:-1 tvg-id="IsiboTV.rw" tvg-name="Isibo TV" tvg-logo="https://i.imgur.com/bXhEeTC.png" tvg-country="RW" tvg-language="kin" group-title="🇷🇼 Rwanda",Isibo TV (720p)
 https://5c46fa289c89f.streamlock.net/pub2live/myStream/playlist.m3u8
-#EXTINF:-1 tvg-id="KC2.rw" tvg-name="KC2" tvg-logo="https://i.imgur.com/PsYPzNc.png" tvg-country="RW" tvg-language="eng;kin;fra" group-title="🇷🇼 Rwanda",KC2 (480p)
+#EXTINF:-1 tvg-id="KC2.rw" tvg-name="KC2" tvg-logo="https://i.imgur.com/PsYPzNc.png" tvg-country="RW" tvg-language="eng;kin;fra" group-title="🇷🇼 Rwanda",KC2 (720p)
 https://5c46fa289c89f.streamlock.net/kc2/kc2/chunklist.m3u8
-#EXTINF:-1 tvg-id="RwandaTV.rw" tvg-name="Rwanda TV" tvg-logo="https://i.imgur.com/4nbGvxW.png" tvg-country="RW" tvg-language="eng;kin;fra" group-title="🇷🇼 Rwanda",Rwanda TV (1080p)
+#EXTINF:-1 tvg-id="RwandaTV.rw" tvg-name="Rwanda TV" tvg-logo="https://i.imgur.com/4nbGvxW.png" tvg-country="RW" tvg-language="eng;kin;fra" group-title="🇷🇼 Rwanda",Rwanda TV (480p)
 https://5c46fa289c89f.streamlock.net/rtv25/rtv/playlist.m3u8
 #EXTINF:-1 tvg-id="TV1.rw" tvg-name="TV1" tvg-logo="https://i.imgur.com/nQNOHJx.png" tvg-country="RW" tvg-language="eng;kin" group-title="🇷🇼 Rwanda",TV1 (480p)
 https://live.tv1.rw/index.m3u8
@@ -436,7 +432,7 @@ https://tv.sunnahmediagroupe.com/index.m3u8
 https://vdo3.pro-fhi.net:3218/stream/play.m3u8
 #EXTINF:-1 tvg-id="GMSTV.sn" tvg-name="GMS TV" tvg-logo="https://i.imgur.com/Ue02CIH.png" tvg-country="SN" tvg-language="fra" group-title="🇸🇳 Sénégal",GMS TV (1080p)
 https://acasmedia6.acangroup.org/gmstv/gmstv_output/playlist.m3u8
-#EXTINF:-1 tvg-id="LougaTV.sn" tvg-name="Louga TV" tvg-logo="https://i.ibb.co/xXZ5kFy/unnamed.jpg" tvg-country="SN" tvg-language="fra" group-title="🇸🇳 Sénégal",Louga TV (720p)
+#EXTINF:-1 tvg-id="LougaTV.sn" tvg-name="Louga TV" tvg-logo="https://i.ibb.co/xXZ5kFy/unnamed.jpg" tvg-country="SN" tvg-language="fra" group-title="🇸🇳 Sénégal",Louga TV (480p)
 https://stream.sen-gt.com/Mbacke/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="SenewebTV.sn" tvg-name="Seneweb TV" tvg-logo="https://i.imgur.com/i9P2qjs.png" tvg-country="SN" tvg-language="fra" group-title="🇸🇳 Sénégal",Seneweb TV
 https://vdo2.pro-fhi.net:3297/stream/play.m3u8
@@ -470,12 +466,14 @@ https://hls.newworldtv.com/nw-magazine/video/live.m3u8
 https://cdn140m.panaccess.com/HLS/RTVJA/index.m3u8
 #EXTINF:-1 tvg-id="TelevisionEspoir47.tg" tvg-name="Television Espoir 47" tvg-logo="https://i.imgur.com/utBh0xL.png" tvg-country="TG" tvg-language="fra" group-title="🇹🇬 Togo",Television Espoir 47 (720p)
 https://cdn140m.panaccess.com/HLS/Espoir47/index.m3u8
+#EXTINF:-1 tvg-id="AlInsenTV.tn" tvg-name="Al Insen TV" tvg-logo="https://i.imgur.com/Hkdwoe8.png" tvg-country="TN" tvg-language="ara" group-title="🇹🇳 Tunisie",Al Insen TV (576p)
+http://edge02.cdn.omxx.net/live/ar/tn/xx/alinsen/index.m3u8
 #EXTINF:-1 tvg-id="AttessiaTV.tn" tvg-name="Attessia TV" tvg-logo="https://i.imgur.com/kmfRNVy.png" tvg-country="TN" tvg-language="ara" group-title="🇹🇳 Tunisie",Attessia TV (576p)
 http://edge02.cdn.omxx.net/live/ar/tn/xx/attessia/index.m3u8
 #EXTINF:-1 tvg-id="ElWatania1.tn" tvg-name="El Watania 1" tvg-logo="https://i.imgur.com/gNr2V14.png" tvg-country="TN" tvg-language="ara" group-title="🇹🇳 Tunisie",El Watania 1 (720p)
+https://sw1.tanitweb.net/TunisiaTV/_definst_/watania1/chunklist.m3u8
+#EXTINF:-1 tvg-id="ElWatania2.tn" tvg-name="El Watania 2" tvg-logo="https://i.imgur.com/kgkrD3V.png" tvg-country="TN" tvg-language="ara" group-title="🇹🇳 Tunisie",El Watania 2 (720p)
 https://sw1.tanitweb.net/TunisiaTV/_definst_/watania2/chunklist.m3u8
-#EXTINF:-1 tvg-id="ElWatania2.tn" tvg-name="El Watania 2" tvg-logo="https://i.imgur.com/kgkrD3V.png" tvg-country="TN" tvg-language="ara" group-title="🇹🇳 Tunisie",El Watania 2 (1080p)
-https://sw1.tanitweb.net/TunisiaTV/_definst_/watania2/playlist.m3u8?DVR
 #EXTINF:-1 tvg-id="ElhiwarEttounsiTV.tn" tvg-name="Elhiwar Ettounsi TV" tvg-logo="https://i.imgur.com/qYG1qLO.png" tvg-country="TN" tvg-language="ara" group-title="🇹🇳 Tunisie",Elhiwar Ettounsi TV (720p)
 http://edge02.cdn.omxx.net/live/ar/tn/xx/elhiwar_ettounsi/index.m3u8
 #EXTINF:-1 tvg-id="ElyssaTV.tn" tvg-name="Elyssa TV" tvg-logo="https://tv.elyssatv.com/logo.png" tvg-country="TN" tvg-language="ara" group-title="🇹🇳 Tunisie",Elyssa TV (1080p)
@@ -484,6 +482,8 @@ https://tv.elyssatv.com/live/master.m3u8
 http://edge02.cdn.omxx.net/live/ar/tn/xx/hannibal/index.m3u8
 #EXTINF:-1 tvg-id="MosaiqueFM.tn" tvg-name="Mosaique FM" tvg-logo="https://i.imgur.com/GDUykah.png" tvg-country="TN" tvg-language="ara" group-title="🇹🇳 Tunisie",Mosaique FM (1080p)
 https://webcam.mosaiquefm.net/mosatv/_definst_/studio/playlist.m3u8?DVR
+#EXTINF:-1 tvg-id="NessmaElJadida.tn" tvg-name="Nessma El Jadida" tvg-logo="https://i.imgur.com/66CJtdz.png" tvg-country="TN" tvg-language="ara;fra" group-title="🇹🇳 Tunisie",Nessma El Jadida (720p)
+http://edge02.cdn.omxx.net/live/ar/tn/xx/nessma_ejdida/index.m3u8
 #EXTINF:-1 tvg-id="TelvzaTV.tn" tvg-name="Telvza TV" tvg-logo="https://i.imgur.com/3VTZ1QC.png" tvg-country="TN" tvg-language="ara" group-title="🇹🇳 Tunisie",Telvza TV (720p)
 http://edge02.cdn.omxx.net/live/ar/tn/xx/telvza/index.m3u8
 #EXTINF:-1 tvg-id="TunisnaTV.tn" tvg-name="Tunisna TV" tvg-logo="https://i.imgur.com/EePmh2R.png" tvg-country="TN" tvg-language="ara;fra" group-title="🇹🇳 Tunisie",Tunisna TV (576p)
